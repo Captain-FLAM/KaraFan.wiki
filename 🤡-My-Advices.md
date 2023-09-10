@@ -7,7 +7,7 @@
   (it can helps to get more brilliant vocals)
 - Check the quality of the **input audio** file in Audacity (with **Linear Spectrogram** view) to have at least 20 KHz of Bandwidth :
 
-<br>
+<br />
 [![Audacity Spectrogram](images/Advice_Spectrogram_mini.jpg)](images/Advice_Spectrogram.jpg)
 
 and ...  
