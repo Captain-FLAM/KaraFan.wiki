@@ -10,9 +10,9 @@
 
 ### 🚀 [INSTALL](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%9A%80-INSTALL)
 
-- on Google Colab
+- on Google **Colab**
 - on Your PC with Visual Studio **Code**
-- on Your PC with a command line in a shell (and usage)
+- on Your PC with a **command line** in a shell (and usage)
 
 ### 🥣 [My Magic « Recipe »](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%A5%A3-My-Magic-%C2%AB-Recipe-%C2%BB)
 
