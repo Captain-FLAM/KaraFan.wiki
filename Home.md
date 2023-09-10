@@ -4,7 +4,7 @@
 
 - To get the best instrumental results
 - For **testing**
-- Testing YouTube Tutorial
+- Testing : YouTube Tutorial
 
 ### 🚀 [INSTALL](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%9A%80-INSTALL)
 
