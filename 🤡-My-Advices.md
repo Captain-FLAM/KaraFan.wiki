@@ -24,6 +24,8 @@ With the choice of Models in **version 1.2** :
 
 With the new **TEST MODE** in **version 1.3** :
 
-I've made a [Tutorial on YouTube]()
+*I've made a [Tutorial on YouTube]()* ... (Coming soon)
+
+~
 
 ----
