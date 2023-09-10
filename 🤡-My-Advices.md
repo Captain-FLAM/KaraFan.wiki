@@ -23,7 +23,7 @@ For example : if you want to **re-process** only **Vocals** again with another m
 - Click on **RE-Process « Vocals »** button
 - Click on « Start » button again
 
-## *I've made a [Tutorial on YouTube]()* ... (Coming soon)
+## *I've made a Tutorial on YouTube* ... (Coming soon)
 
 ~
 
