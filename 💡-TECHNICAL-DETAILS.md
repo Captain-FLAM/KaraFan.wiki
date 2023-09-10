@@ -10,9 +10,9 @@ For now, I use only these 2 MDX models : « **Int HQ 3** » & « **Kim Vocal 2**
 | 2 - Instrumental Extraction (with A.I.) from Normalized | 2 - Music_extract.flac |
 | 3 - Volume Compensation for Instrumental | *(internal)* |
 | 4 - Subtraction of Instrumental from Normalized (remove Music) | 3 - Audio_sub_Music.flac |
-| 5 -**Final** Vocal Extraction (with A.I.) from "Audio_sub_Music" | 4_F - Vocals.flac |
+| 5 -**FINAL** Vocal Extraction (with A.I.) from "Audio_sub_Music" | 4_F - Vocals.flac |
 | 6 - Volume Compensation for Vocals | *(internal)* |
-| 7 -**Final** Subtraction of Vocals from Normalized | 5_F - Music.flac |
+| 7 -**FINAL** Subtraction of Vocals from Normalized | 5_F - Music.flac |
 | 8 - Bleeding Vocals/Other in final "Music" | 6 - Bleeding_in_Music.flac |
 
 Details of each step :
