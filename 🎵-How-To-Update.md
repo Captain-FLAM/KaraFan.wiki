@@ -2,6 +2,8 @@
 
 1️⃣ Restart your Colab
 
+- Choose one of this 2 options :
+
 ![Restart Colab](images/Re-Start_Colab.png)
 
 2️⃣ Run your Colab
