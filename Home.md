@@ -12,7 +12,7 @@
 - on Your PC with Visual Studio **Code**
 - on Your PC with a command line in a shell (and usage)
 
-### 🎵 How To Update ?
+### 🎵 [How To Update ?](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%8E%B5-How-To-Update-%3F)
 
 ### 🥣 [My Magic « Recipe »](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%A5%A3-My-Magic-%C2%AB-Recipe-%C2%BB)
 
