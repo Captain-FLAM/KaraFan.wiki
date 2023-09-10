@@ -5,7 +5,8 @@
   (by e.g : I had to propose to you ONLY the CBR 320k Joint-Stereo to avoid Cut-OFF @ 16 KHz in saved files).
 - Use the **« SRS »** option (see below) to get a full band result with the Narrow Band voices models.  
   (it can helps to get more brilliant vocals)
-- Check the quality of the **input audio** file in Audacity (with **Linear Spectrogram** view) to have at least 20 KHz of Bandwidth.  
+- Check the quality of the **input audio** file in Audacity (with **Linear Spectrogram** view) to have at least 20 KHz of Bandwidth :
+
 [![Audacity Spectrogram](images/Advice_Spectrogram_mini.jpg)](images/Advice_Spectrogram.jpg)
 
 and ...  
