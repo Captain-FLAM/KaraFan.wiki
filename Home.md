@@ -1,6 +1,6 @@
 ## 📖 Table of Contents
 
-### 🎵 [How To Update ?](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%8E%B5-How-To-Update-%3F)
+### 🎵 [How To Update ?](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%8E%B5-How-To-Update)
 
 ### 🤡 [My Advices](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%A4%A1-My-Advices)
 
