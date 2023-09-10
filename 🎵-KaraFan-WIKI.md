@@ -1,5 +1,3 @@
-# 🎵 KaraFan WIKI
-
 ## 📖 Table of Contents
 
 - [🤡 My Advices](#-my-advices)
