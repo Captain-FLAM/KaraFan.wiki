@@ -1,15 +1,17 @@
-📦 **Prerequisites**
+## 📦 **Prerequisites**
 
 - **Python 3.10**  (Torch CUDA doesn't work yet with 3.11 !)
 - PyTorch CUDA
+
+----
 
 You can run KaraFan with any [Frontends that support Jupyter widgets](https://github.com/jupyter/jupyter/wiki/Jupyter-Widgets#frontends-that-support-jupyter-widgets)
 
 Your **CONFIGURATION** will be saved each time you click the « **Start** » button.
 
-I develop this project with **GUI** in mind and it works :
+I've developed this project with **GUI** in mind and it works :
 
-### ✅ on Google Colab
+## ✅ on Google Colab
 
 1️⃣ Go there : [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Captain-FLAM/KaraFan/blob/master/KaraFan.ipynb)
 
@@ -22,7 +24,7 @@ and **copy** this Colab notebook on your Google Drive.
 If the system disconnects while saving an audio file, you will need to delete this file before restarting Colab, as the saved file may be incomplete !!  
 And especially if the "**GOD Mode**" is activated !
 
-### ✅ on Your PC with Visual Studio **Code**
+## ✅ on Your PC with Visual Studio **Code**
 
 1️⃣ Install the Jupyter extension from Microsoft in VS Code
 
@@ -56,7 +58,7 @@ Install.bat
 
 6️⃣ Run the Notebook ... That's it ! 😎
 
-### ✅ on Your PC with a command line in a shell :
+## ✅ on Your PC with a command line in a shell :
 
 Follow the steps 2️⃣ , 3️⃣ , 4️⃣ , 5️⃣ as for Visual Studio Code.
 
@@ -78,18 +80,20 @@ or
 python -m App.inference --help
 ```
 
+Use « Config_PC.ini » instead of specifying all options in command line :  
+(You **still need** to specify the input files or songs folder)
+
 ```bash
 python -m App.inference --input song1.mp3 song2.flac song3.wav --use_config
 ```
 
-*Use «* Config_PC.ini *» instead of specifying all options in command line.*  
-*You **still need** to specify the input files or songs folder.*
+Use specific options with command line :
 
 ```bash
 python -m App.inference --input song1.mp3 song2.flac song3.wav --output Results --output_format MP3 --overlap_MDX 0.25 --chunk_size 500000 --DEBUG --GOD_MODE
 ```
 
-# 📂 STRUCTURE
+## 📂 STRUCTURE
 
 After installation, you'll find new folders at the root of your Google Drive with the following structure :
 
@@ -101,6 +105,6 @@ After installation, you'll find new folders at the root of your Google Drive wit
 | / Music            | Here you can put your audio files (or choose another one) |
 | / Results          | Here you will find your extracted audio files (or another one) |
 
-.
+~
 
----
+----
