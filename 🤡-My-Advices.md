@@ -18,9 +18,9 @@ With the new **TEST MODE** in **version 1.3** :
 	(and don't forget to check the **bleedings** with DEBUG mode)
 3. Choose the best model for **Vocals** first
 4. Then, you can eventually affinate the choice of the best model for **Instrum**  
-	And for example, if you want to **re-process** only **Vocals** again with another model :
-	~~ - Delete the "4_F" & "5_F" & "6" files in your song "Results" folder~~  
-	~~ - Click on « Start » button again~~
+	And for example, if you want to **re-process** only **Vocals** again with another model :  
+	~~- Delete the "4_F" & "5_F" & "6" files in your song "Results" folder~~  
+	~~- Click on « Start » button again~~  
 	- Click on RE-Process « Vocals » button
 
 - *I've made a [Tutorial on YouTube]()* ... (Coming soon)
