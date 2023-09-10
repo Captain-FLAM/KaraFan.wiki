@@ -61,6 +61,8 @@ The bleeding vocals or other elements are obtained by subtracting 1st "Music_ext
 These steps collectively represent the audio processing workflow, which separates vocals and instruments from a music track and handles various audio adjustments and filtering.  
 Some steps involve internal operations without generating separate output files.
 
+----
+
 You you want to **better understand**, you can pursue your reading into : 💡 [Technical Details](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%92%A1-Technical-Details)
 
 .
