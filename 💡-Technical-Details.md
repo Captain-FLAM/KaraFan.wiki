@@ -45,16 +45,40 @@ Option to use the soprano mode as a model bandwidth extender to make narrowband 
 * use lowpass & highpass filters to create the multiband ensemble of the 2 separated audio, using the shifted sample rate results as the high band to fill what's above the cutoff of the model.
 * with scipy.signal.resample_poly, a ratio of 5/4 for up/down before processing does the trick for models with cutoff at 17.5khz
 
-**User Stories/Use Cases/Benefits:**
+**User Stories/Use Cases/Benefits :**
 
 Fullband results with "old" narrowband models
 
-**Potential Challenges/Considerations:**
+**Potential Challenges/Considerations :**
 
 A smooth transition with zerophase soft filtering between the 2 bands works better than brickwall filters, around 14000 hertz was a good value in my few tests.  
 Make sure to not have volume changes in the crossover region (I've used Linkwitz-Riley filters).
 
 Downside is first, the doubled separation time because of the 2 passes, and that the separation quality of the shifted sample rate audio is often lower than the normal processed one, but in most of the cases, as it's using only its high freq, it's enough the make that "fullband trick" works very well !
+
+## « Big Shift » trick
+
+**Feature Description :**
+
+Improved version of Demucs' "shift trick", that is originaly shifting the full audio by inserting a random lengthed silence between 0 and 0.5 seconds.
+
+The "big shift trick" uses instead a fixed shifting value (+1 second) for each shift.  
+This larger shifting give a bit better results than with the original one and it removes the randomness.
+
+This is working great with Demucs AND MDX !
+(Not tried with VR arch models)
+
+**User Stories/Use Cases/Benefits :**
+
+Give slightly better quality separations.
+
+**Potential Challenges/Considerations :**
+
+My first implementation was padding the full mixture with zeros, like it's done in most of the cases. But each "BigShift" being 1 second length, with BigShifts=20 means adding 20seconds of silence. So kinda wasting ressources.  
+In current implementation, it takes the "shifted" part from begining of the mixture and move it to the end, process the file and then move back the "shifted"' part to its original place. Surprisingly, that doesn't create artifacts (that would be easily identified, every seconds).  
+This need to be confirmed with Demucs processing as my implementation is only for MDX models.
+
+Downside of this implementation, it must has a limit depending of the length of the processed song (because f.e. it can't do a shift of 40sec with a 30sec long mixture).
 
 ~
 

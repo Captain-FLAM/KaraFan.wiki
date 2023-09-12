@@ -1,3 +1,5 @@
+**Once KaraFan is installed**, Updates are automatically managed in Colab & Visual Studio Code :
+
 ## ✅ on Google Colab
 
 1️⃣ Restart your Colab
@@ -35,6 +37,12 @@ python -m App.setup
 ```
 
 What else ... ?
+
+### BUT on your PC :
+
+If you don't have **Git** installed, you have to download the source code zip file and unzip it in the folder you created.
+
+You will have to download & unzip the zip file again each time you want to update the project when a new version is available.
 
 ~
 
