@@ -23,7 +23,8 @@
 - Volume Compensations
 - About « Silent » filter
 - GOD MODE ??
-- « SRS » - Soprano mode by Jarredou
+- « SRS » - Soprano mode (by Jarredou)
+- « Big Shifts » Trick (by Jarredou)
 
 ~
 

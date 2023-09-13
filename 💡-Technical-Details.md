@@ -34,7 +34,7 @@ by e.g :
 
 It will re-process only 3 & 4 and load 1 & 2 instead of re-processing it ... got it ?
 
-## « SRS » - Soprano mode by Jarredou
+## « SRS » - Soprano mode
 
 Option to use the soprano mode as a model bandwidth extender to make narrowband models fullband. (At least those with a cutoff between 14 Khz - 17.5 Khz).
 
@@ -56,7 +56,7 @@ Make sure to not have volume changes in the crossover region (I've used Linkwitz
 
 Downside is first, the doubled separation time because of the 2 passes, and that the separation quality of the shifted sample rate audio is often lower than the normal processed one, but in most of the cases, as it's using only its high freq, it's enough the make that "fullband trick" works very well !
 
-## « Big Shift » trick
+## « Big Shifts » Trick
 
 **Feature Description :**
 

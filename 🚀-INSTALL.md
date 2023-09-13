@@ -1,10 +1,3 @@
-## 📦 **Prerequisites**
-
-- **Python 3.10**  (Torch CUDA doesn't work yet with 3.11 !)
-- PyTorch CUDA
-
-----
-
 You can run KaraFan with any [Frontends that support Jupyter widgets](https://github.com/jupyter/jupyter/wiki/Jupyter-Widgets#frontends-that-support-jupyter-widgets)
 
 Your **CONFIGURATION** will be saved each time you click the « **Start** » button.
@@ -21,10 +14,22 @@ and **copy** this Colab notebook on your Google Drive.
 2️⃣ Run your Colab Notebook and authorize the access to your Google Drive ... That's it ! 😎
 
 **IMPORTANT** :  
-If the system disconnects while saving an audio file, you will need to delete this file before restarting Colab, as the saved file may be incomplete !!  
+If the **system disconnects** while saving an audio file, you will need to delete this file before restarting Colab, as the saved file may be incomplete !!  
 And especially if the "**GOD Mode**" is activated !
 
-## ✅ on Your PC with Visual Studio **Code**
+----
+
+## ✅ on Your PC
+
+### 📦 **Prerequisites**
+
+You need to install first :
+
+- [**Python 3.10**]()  (Torch CUDA doesn't work yet with 3.11 !)
+- PyTorch CUDA
+
+
+### ✅ with Visual Studio **Code**
 
 1️⃣ Install the Jupyter extension from Microsoft in VS Code
 
@@ -58,7 +63,7 @@ Install.bat
 
 6️⃣ Run the Notebook ... That's it ! 😎
 
-## ✅ on Your PC with a command line in a shell :
+### ✅ with a command line in a shell :
 
 Follow the steps 2️⃣ , 3️⃣ , 4️⃣ , 5️⃣ as for Visual Studio Code.
 
