@@ -1,3 +1,8 @@
+The version 2 of my Recipe didn't satisfied my ears !!
+
+So , now I'm cooking the version 3 ..
+
+
 For now, I use only these 2 MDX models : « **Int HQ 3** » & « **Kim Vocal 2** »  
 (I know some people prefer the « **Voc_FT** » model, but personally I found it muddier than Kim Vocal 2 in my tests)  
 \--

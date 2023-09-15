@@ -2,47 +2,50 @@
 
 ## ✅ on Google Colab
 
-1️⃣ Restart your Colab
+If your KaraFan **version is inferior to 1.4** :
 
-- Choose one of this 2 options :
+- Delete your copy of Colab notebook on your Google Drive.
+- Restart from here : [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Captain-FLAM/KaraFan/blob/master/KaraFan.ipynb)
+
+**ELSE :**
+
+1️⃣ **Restart** your Colab
+
+- Choose the first option available between these 2 in the menu "**Runtime**" :
 
 ![Restart Colab](images/Re-Start_Colab.png)
 
-2️⃣ Run your Colab
+2️⃣ Run your Colab **AGAIN** ... That's it ! 😎
 
-3️⃣ When you will see this :
+----
 
-> NOW, you have to go AGAIN in Colab menu, "Runtime > Restart and Run all" to use the new version of "KaraFan" !
+## ✅ on Your PC
 
-4️⃣ Re-start your Colab **AGAIN** ... That's it ! 😎
+**At the INSTALL step**, if you didn't install **Git** and you didn't **clone the repository**, you will have to download & unzip the source code file again & again each time you want to update the project when a new version is available.
 
-## ✅ on Your PC with Visual Studio **Code**
+**ELSE :**
 
-1️⃣ Open KaraFan.ipynb in VS Code (with Jupyter extension installed, of course !)
+## ✅ with Visual Studio **Code**
 
-2️⃣ Restart if needed
+1️⃣ **After** the Automagic Update, **Restart** the notebook
 
-3️⃣ Run All
+![Restart VSCode](images/Re-Start_VSCode.png)
 
-4️⃣ **Restart** & Run the Notebook ... That's it ! 😎
+2️⃣ Run the Notebook **AGAIN** ... That's it ! 😎
 
-## ✅ on Your PC with a command line in a shell :
+## ✅ with a command line in a shell :
 
 1️⃣ Go inside the folder « KaraFan » and execute the following command :
 
 ```bash
-py -3.10 -m App.setup
-or
 python -m App.setup
 ```
 
 What else ... ?
 
-### BUT on your PC :
+## ✅ Nothing goes right ?
 
-If you don't have **Git** installed, you have to download the source code zip file and unzip it in the folder you created.
-
-You will have to download & unzip the zip file again each time you want to update the project when a new version is available.
+Take a look at this [**Video Tutorial**](https://www.youtube.com/watch?v=XZAF2rzc2Q4) - Made by one Fan of KaraFan : **Bas Curtiz** - 🥰
 
 ~
 

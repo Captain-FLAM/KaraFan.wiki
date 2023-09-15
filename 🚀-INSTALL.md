@@ -25,30 +25,31 @@ And especially if the "**GOD Mode**" is activated !
 
 You need to install first :
 
-- [**Python 3.10**]()  (Torch CUDA doesn't work yet with 3.11 !)
-- PyTorch CUDA
+- [**Python 3.10**](https://www.python.org/downloads/release/python-31011/)  (pyTorch **CUDA** doesn't work yet with 3.11 !)
 
+If you already have another versions of Python installed, you will have to :
 
-### ✅ with Visual Studio **Code**
+- Be sure to check the option « Install (py) **launcher** for all users »
+- Replace the command « python » by « **py -3.10** » in the following instructions.
 
-1️⃣ Install the Jupyter extension from Microsoft in VS Code
-
-2️⃣ Choose a folder on your PC where you wish to store the « KaraFan » project and **go inside it**.
+1️⃣ Choose a folder on your PC where you wish to store the « KaraFan » project and **go inside it**.
 
 - You can pick any folder you want, but it's better to take the same folder where you store your Google Drive.
 - For example, on my PC : I have a folder named « Mon Drive » (in french) that is synchronized with my Google Drive.
 
-3️⃣ Clone this repository in this folder by using the command line :
+2️⃣ Install [**Git**](https://git-scm.com/downloads) if you want to benefit of the **Automagic Updates** system.
+
+Then, clone this repository in this folder by using this command line :
 
 ```bash
-git clone https://github.com/Captain-FLAM/KaraFan.git
+git clone https://github.com/Captain-FLAM/KaraFan.git "KaraFan-master"
 ```
 
-Or if you don't have **Git** installed, you can download the zip file and unzip it in the folder you created.
+OR if you **don't want Git**, you can download the **CODE** zip file and unzip it in the folder you've created.
 
 But you will have to download & unzip the zip file again each time you want to update the project when a new version is available.
 
-4️⃣ Install **only once** PyTorch CUDA :
+3️⃣ Install **only once** PyTorch CUDA & the required Python packages :
 
 - Windows :
 
@@ -57,42 +58,51 @@ Install.bat
 ```
 
 - Linux / Mac :  
-  Go to the [PyTorch website](https://pytorch.org/get-started/locally/) to pick the installation command that fits your system.
+  Go to the [PyTorch website](https://pytorch.org/get-started/locally/) to pick the installation command that fits your system.  
+  Then, execute in a shell :
 
-5️⃣ Install **Git** if you want to benefit from the **Automagic Updates** system.
+```bash
+pip3.10 install -r requirements.txt
+pip3.10 install -r requirements_PC.txt
+```
 
-6️⃣ Run the Notebook ... That's it ! 😎
+### ✅ with Visual Studio **Code**
+
+1️⃣ Install [Visual Studio Code](https://code.visualstudio.com/)
+
+2️⃣ Install the [Jupyter extension](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
+
+3️⃣ Double-click on **VSCode.code-workspace** -> This will open the « KaraFan » project with Visual Studio Code
+
+4️⃣ Run the Notebook ... That's it ! 😎  
+(When it asks you to select a python kernel, choose the "**Python 3.10**")
 
 ### ✅ with a command line in a shell :
 
-Follow the steps 2️⃣ , 3️⃣ , 4️⃣ , 5️⃣ as for Visual Studio Code.
+1️⃣ Go inside the folder « KaraFan » then execute :
 
-6️⃣ Go inside the folder « KaraFan » and execute the following command to install all the required Python packages :
+To update, **ONLY** if you have Git installed :
 
 ```bash
-py -3.10 -m App.setup
-or
 python -m App.setup
 ```
 
-(this command **works also to automagic update** the project with Git on Windows, Linux & Mac)
-
-**Examples of usage :**
+To see all options and parameters :
 
 ```bash
-py -3.10 -m App.inference --help
-or
 python -m App.inference --help
 ```
 
-Use « Config_PC.ini » instead of specifying all options in command line :  
+**Examples of use :**
+
+To use « Config_PC.ini » instead of specifying all options in command line :  
 (You **still need** to specify the input files or songs folder)
 
 ```bash
 python -m App.inference --input song1.mp3 song2.flac song3.wav --use_config
 ```
 
-Use specific options with command line :
+Use it with specific options :
 
 ```bash
 python -m App.inference --input song1.mp3 song2.flac song3.wav --output Results --output_format MP3 --overlap_MDX 0.25 --chunk_size 500000 --DEBUG --GOD_MODE
@@ -102,13 +112,13 @@ python -m App.inference --input song1.mp3 song2.flac song3.wav --output Results 
 
 After installation, you'll find new folders at the root of your Google Drive with the following structure :
 
-| Folder             | Function                                                  |
-| ------------------ | --------------------------------------------------------- |
-| / KaraFan          | (the root)                                                |
-| / KaraFan / App    | This is the main Application                              |
-| / KaraFan / Models | Where all the models are stored                           |
-| / Music            | Here you can put your audio files (or choose another one) |
-| / Results          | Here you will find your extracted audio files (or another one) |
+| Folder | Function |
+| ------ | -------- |
+| / KaraFan | where config files are saved |
+| / KaraFan / Models | Where all the models are stored |
+| / KaraFan-master | For **local** install or if you are a Colab **Developer** |
+| / Music | Here you can put your audio files (or choose another one) |
+| / Results | Here you will find your extracted audio files (or another one) |
 
 ~
 
