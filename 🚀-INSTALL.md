@@ -114,8 +114,8 @@ After installation, you'll find new folders at the root of your Google Drive wit
 
 | Folder | Function |
 | ------ | -------- |
-| / KaraFan | where config files are saved |
-| / KaraFan / Models | Where all the models are stored |
+| / KaraFan_user | where config files are saved |
+| / KaraFan_user / Models | Where all the models are stored |
 | / KaraFan-master | For **local** install or if you are a Colab **Developer** |
 | / Music | Here you can put your audio files (or choose another one) |
 | / Results | Here you will find your extracted audio files (or another one) |

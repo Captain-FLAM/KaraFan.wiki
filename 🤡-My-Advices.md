@@ -15,7 +15,7 @@
 2. Try all the Vocals models one by one, and compare the results with Audacity.  
 	(with **RMS Contrast Analyse of dB levels** and **Linear Spectrogram** views)  
 	(and don't forget to check the **bleedings** with DEBUG mode)
-3. Choose the best model for **Vocals** first
+3. Choose the best models for **Vocals** first
 4. Then, you can eventually raffinate the choice of the best model for **Instrum**  
 
 For example : if you want to **re-process** only **Vocals** again with another model :  

@@ -2,13 +2,6 @@
 
 ## ✅ on Google Colab
 
-If your KaraFan **version is inferior to 1.4** :
-
-- Delete your copy of Colab notebook on your Google Drive.
-- Restart from here : [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Captain-FLAM/KaraFan/blob/master/KaraFan.ipynb)
-
-**ELSE :**
-
 1️⃣ **Restart** your Colab
 
 - Choose the first option available between these 2 in the menu "**Runtime**" :
