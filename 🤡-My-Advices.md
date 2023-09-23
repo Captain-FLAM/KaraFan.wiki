@@ -3,8 +3,6 @@
 - Use a **Full Band** input audio files (preferably FLAC instead of MP3).
 - Save your audio files in **FLAC** format instead of MP3, because it's a destructive format !  
   (by e.g : I had to propose to you ONLY the CBR 320k Joint-Stereo to avoid Cut-OFF @ 16 KHz in saved files).
-- Use the **« SRS »** option (see below) to get a full band result with the Narrow Band voices models.  
-  (it can help to get more brilliant vocals)
 - Check the quality of the **input audio** file in Audacity (with **Linear Spectrogram** view) to have at least 20 KHz of Bandwidth :  
   [![Audacity Spectrogram](images/Advice_Spectrogram_mini.jpg)](images/Advice_Spectrogram.jpg)
 
@@ -15,7 +13,7 @@
 2. Try all the Vocals models one by one, and compare the results with Audacity.  
 	(with **RMS Contrast Analyse of dB levels** and **Linear Spectrogram** views)  
 	(and don't forget to check the **bleedings** with DEBUG mode)
-3. Choose the best models for **Vocals** first
+3. Choose the best models for **Vocals** first !
 4. Then, you can eventually raffinate the choice of the best model for **Instrum**  
 
 For example : if you want to **re-process** only **Vocals** again with another model :  

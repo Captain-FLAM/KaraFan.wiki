@@ -2,13 +2,18 @@
 
 ## ✅ on Google Colab
 
-1️⃣ **Restart** your Colab
+1️⃣ Only **IF** you have any trouble, start from a **NEW** Colab Notebook :
 
-- Choose the first option available between these 2 in the menu "**Runtime**" :
+- Delete your actual copy of the KaraFan notebook
+- Start fom a fresh one : [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Captain-FLAM/KaraFan/blob/master/KaraFan.ipynb)
+
+2️⃣ **Else** just **Restart** your Colab :
+
+- Choose the first option available between these 2 in the menu "**Runtime**"
 
 ![Restart Colab](images/Re-Start_Colab.png)
 
-2️⃣ Run your Colab **AGAIN** ... That's it ! 😎
+3️⃣ Run your Colab **AGAIN** ... That's it ! 😎
 
 ----
 
