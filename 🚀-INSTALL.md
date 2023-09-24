@@ -13,6 +13,8 @@ and **copy** this Colab notebook on your Google Drive.
 
 2️⃣ Run your Colab Notebook and authorize the access to your Google Drive ... That's it ! 😎
 
+3️⃣ **Each time** you have finished to process a song or a folder, you have to **Restart** your Colab, as **KaraFan kills the Colab session** at the end to save your credit units.
+
 **IMPORTANT** :  
 If the **system disconnects** while saving an audio file, you will need to delete this file before restarting Colab, as the saved file may be incomplete !!  
 And especially if the "**GOD Mode**" is activated !
