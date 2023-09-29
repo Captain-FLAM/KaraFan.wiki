@@ -1,12 +1,9 @@
 ## 📖 Table of Contents
 
-### 🚀 [INSTALL](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%9A%80-INSTALL)
+### 🚀 INSTALL
 
-- on Google **Colab**
-- on Your PC with **Visual Studio CODE**
-- on Your PC with a **command line** in a shell (and usage)
-
-### 🎵 [How To Update ?](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%8E%B5-How-To-Update)
+- on [**Google Colab**](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%9A%80-INSTALL)
+- on [**Your PC**]()
 
 ### 🤡 [My Advices](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%A4%A1-My-Advices)
 

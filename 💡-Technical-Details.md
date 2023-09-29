@@ -6,6 +6,19 @@ Volume compensation is a process that adjusts the volume of the audio to compens
 This is necessary because the volume of the audio is reduced during the separation process.   
 The volume compensation process is performed internally and does not generate a separate output file.
 
+## How we calculate the Cut-Off ?
+
+Jarredou have found a way to calculate the cutoff frequency of a model !  
+It is calculated by the following formula :
+
+```
+cutoff = samplerate / N_FFT_scale * dim_F_set
+
+```
+
+You can find all the values of the parameters in the **Models_DATA.csv** in the **App** folder.  
+(that you can open with Excel or LibreOffice Calc)
+
 ## About « Silent » filter
 
 Make silent the parts of audio where dynamic range (RMS) goes below threshold.  

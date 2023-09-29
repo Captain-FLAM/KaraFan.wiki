@@ -1,25 +1,8 @@
-You can run KaraFan with any [Frontends that support Jupyter widgets](https://github.com/jupyter/jupyter/wiki/Jupyter-Widgets#frontends-that-support-jupyter-widgets)
+You can run KaraFan with [**any Frontends** that support Jupyter widgets](https://github.com/jupyter/jupyter/wiki/Jupyter-Widgets#frontends-that-support-jupyter-widgets)
 
 Your **CONFIGURATION** will be saved each time you click the « **Start** » button.
 
 I've developed this project with **GUI** in mind and it works :
-
-## ✅ on Google Colab
-
-1️⃣ Go there : [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Captain-FLAM/KaraFan/blob/master/KaraFan.ipynb)
-
-and **copy** this Colab notebook on your Google Drive.  
-(Menu > File > Save a copy on Drive)
-
-2️⃣ Run your Colab Notebook and authorize the access to your Google Drive ... That's it ! 😎
-
-3️⃣ **Each time** you have finished to process a song or a folder, you have to **Restart** your Colab, as **KaraFan kills the Colab session** at the end to save your credit units.
-
-**IMPORTANT** :  
-If the **system disconnects** while saving an audio file, you will need to delete this file before restarting Colab, as the saved file may be incomplete !!  
-And especially if the "**GOD Mode**" is activated !
-
-----
 
 ## ✅ on Your PC
 
@@ -79,9 +62,42 @@ pip3.10 install -r requirements_PC.txt
 4️⃣ Run the Notebook ... That's it ! 😎  
 (When it asks you to select a python kernel, choose the "**Python 3.10**")
 
-### ✅ with a command line in a shell :
+## ✅ How To Update ?
 
-1️⃣ Go inside the folder « KaraFan » then execute :
+**At the INSTALL step**, if you didn't install **Git** and you didn't **clone the repository**, you will have to download & unzip the source code file again & again each time you want to update the project when a new version is available.
+
+**ELSE :**
+
+### - with Visual Studio **Code**
+
+1️⃣ **After** the Automagic Update, **Restart** the notebook
+
+![Restart VSCode](images/Re-Start_VSCode.png)
+
+2️⃣ Run the Notebook **AGAIN** ... That's it ! 😎
+
+### - with a command line in a shell :
+
+1️⃣ Go inside the folder « KaraFan » and execute the following command :
+
+```bash
+python -m App.setup
+```
+
+What else ... ?
+
+## ✅ Nothing goes right ?
+
+Take a look at this [**Video Tutorial**](https://www.youtube.com/watch?v=XZAF2rzc2Q4) - Made by one Fan of KaraFan : **Bas Curtiz** - 🥰
+
+----
+
+
+### ✅ ~~with a command line in a shell :~~
+
+**I will re-integrate in a future version ...**
+
+1️⃣ ~~Go inside the folder « KaraFan » then execute :~~
 
 To update, **ONLY** if you have Git installed :
 
@@ -116,9 +132,10 @@ After installation, you'll find new folders at the root of your Google Drive wit
 
 | Folder | Function |
 | ------ | -------- |
+| / KaraFan-master | For **local** install or if you are a Colab **Developer** |
 | / KaraFan_user | where config files are saved |
 | / KaraFan_user / Models | Where all the models are stored |
-| / KaraFan-master | For **local** install or if you are a Colab **Developer** |
+| / KaraFan_user / Multi_Song | If you want to test SDR with your own recipes |
 | / Music | Here you can put your audio files (or choose another one) |
 | / Results | Here you will find your extracted audio files (or another one) |
 
