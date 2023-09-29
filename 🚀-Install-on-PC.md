@@ -2,11 +2,9 @@ You can run KaraFan with [**any Frontends** that support Jupyter widgets](https:
 
 Your **CONFIGURATION** will be saved each time you click the « **Start** » button.
 
-I've developed this project with **GUI** in mind and it works :
+I've developed this project with **GUI** in mind and it works on your PC :
 
-## ✅ on Your PC
-
-### 📦 **Prerequisites**
+## 📦 **Prerequisites**
 
 You need to install first :
 
@@ -51,7 +49,7 @@ pip3.10 install -r requirements.txt
 pip3.10 install -r requirements_PC.txt
 ```
 
-### ✅ with Visual Studio **Code**
+## ✅ with Visual Studio **Code**
 
 1️⃣ Install [Visual Studio Code](https://code.visualstudio.com/)
 
@@ -105,13 +103,13 @@ To update, **ONLY** if you have Git installed :
 python -m App.setup
 ```
 
+**Examples of use :**
+
 To see all options and parameters :
 
 ```bash
 python -m App.inference --help
 ```
-
-**Examples of use :**
 
 To use « Config_PC.ini » instead of specifying all options in command line :  
 (You **still need** to specify the input files or songs folder)

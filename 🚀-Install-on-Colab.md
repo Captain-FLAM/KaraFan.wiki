@@ -1,8 +1,6 @@
 Your **CONFIGURATION** will be saved each time you click the « **Start** » button.
 
-I've developed this project with **GUI** in mind and it works :
-
-## ✅ in Google Colab
+I've developed this project with **GUI** in mind and it works on Colab :
 
 1️⃣ Go there : [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Captain-FLAM/KaraFan/blob/master/KaraFan.ipynb)
 
