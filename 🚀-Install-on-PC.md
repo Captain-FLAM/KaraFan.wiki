@@ -15,6 +15,8 @@ If you already have another versions of Python installed, you will have to :
 - Be sure to check the option « Install (py) **launcher** for all users »
 - Replace the command « python » by « **py -3.10** » in the following instructions.
 
+## ✅ Installation
+
 1️⃣ Choose a folder on your PC where you wish to store the « KaraFan » project and **go inside it**.
 
 - You can pick any folder you want, but it's better to take the same folder where you store your Google Drive.
@@ -91,7 +93,7 @@ Take a look at this [**Video Tutorial**](https://www.youtube.com/watch?v=XZAF2rz
 ----
 
 
-### ✅ ~~with a command line in a shell :~~
+## ✅ ~~with a command line~~
 
 **I will re-integrate in a future version ...**
 

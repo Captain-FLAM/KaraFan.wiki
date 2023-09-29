@@ -2,6 +2,8 @@ Your **CONFIGURATION** will be saved each time you click the « **Start** » but
 
 I've developed this project with **GUI** in mind and it works on Colab :
 
+## ✅ Installation
+
 1️⃣ Go there : [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Captain-FLAM/KaraFan/blob/master/KaraFan.ipynb)
 
 and **copy** this Colab notebook on your Google Drive.  
