@@ -3,7 +3,8 @@
 - Use a **Full Band** input audio files (preferably FLAC instead of MP3).
 - Save your audio files in **FLAC** format instead of MP3, because it's a destructive format !  
   (by e.g : I had to propose to you ONLY the CBR 320k Joint-Stereo to avoid Cut-OFF @ 16 KHz in saved files).
-- Check the quality of the **input audio** file in Audacity (with **Linear Spectrogram** view) to have at least 20 KHz of Bandwidth :  
+- Check the quality of the **input audio** file in Audacity (with **Linear Spectrogram** view) to have at least 20 KHz of Bandwidth :
+
   [![Audacity Spectrogram](images/Advice_Spectrogram_mini.jpg)](images/Advice_Spectrogram.jpg)
 
 ## For **testing** :

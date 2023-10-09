@@ -92,39 +92,17 @@ Take a look at this [**Video Tutorial**](https://www.youtube.com/watch?v=XZAF2rz
 
 ----
 
+## ✅ Update with a command line
 
-## ✅ ~~with a command line~~
+**ONLY** if you have **Git** installed !
 
-**I will re-integrate in a future version ...**
-
-1️⃣ ~~Go inside the folder « KaraFan » then execute :~~
-
-To update, **ONLY** if you have Git installed :
+1️⃣ Go inside the folder « KaraFan » then execute :
 
 ```bash
 python -m App.setup
 ```
 
-**Examples of use :**
-
-To see all options and parameters :
-
-```bash
-python -m App.inference --help
-```
-
-To use « Config_PC.ini » instead of specifying all options in command line :  
-(You **still need** to specify the input files or songs folder)
-
-```bash
-python -m App.inference --input song1.mp3 song2.flac song3.wav --use_config
-```
-
-Use it with specific options :
-
-```bash
-python -m App.inference --input song1.mp3 song2.flac song3.wav --output Results --output_format MP3 --overlap_MDX 0.25 --chunk_size 500000 --DEBUG --GOD_MODE
-```
+----
 
 ## 📂 STRUCTURE
 

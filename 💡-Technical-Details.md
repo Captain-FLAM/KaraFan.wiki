@@ -13,7 +13,6 @@ It is calculated by the following formula :
 
 ```
 cutoff = samplerate / N_FFT_scale * dim_F_set
-
 ```
 
 You can find all the values of the parameters in the **Models_DATA.csv** in the **App** folder.  
