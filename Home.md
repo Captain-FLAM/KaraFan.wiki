@@ -11,7 +11,7 @@
 - For **Testing**
 - Testing : YouTube Tutorial (coming ...)
 
-### ☢️ [Settings Advices](https://github.com/Captain-FLAM/KaraFan/wiki/%E2%98%A2-Settings-Advices)
+### ☢️ [Settings Advices](https://github.com/Captain-FLAM/KaraFan/wiki/%E2%98%A2%EF%B8%8F-Settings-Advices)
 
 - For Audiophiles
 - For Testing combinations
