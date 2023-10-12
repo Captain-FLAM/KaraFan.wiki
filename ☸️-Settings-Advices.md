@@ -1,11 +1,11 @@
-## ✅ Fastest results
+## ✅ For Audiophiles
 
-![](images/Settings_Fastest.png)
+![](images/Settings_Audiophiles.png)
 
-## ✅ Standard results (medium)
+## ✅ For Testing combinations
 
-![](images/Settings_Standard.png)
+![](images/Settings_Testing.png)
 
-## ✅ For SDR testing
+## ✅ For Best SDR
 
-![](images/Settings_SDR_Testing.png)
+![](images/Settings_Best_SDR.png)
