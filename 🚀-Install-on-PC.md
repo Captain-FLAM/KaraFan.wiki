@@ -59,7 +59,8 @@ pip3.10 install -r requirements_PC.txt
 
 3️⃣ Double-click on **VSCode.code-workspace** -> This will open the « KaraFan » project with Visual Studio Code
 
-4️⃣ Run the Notebook ... That's it ! 😎  
+4️⃣ Open **KaraFan.ipynb** and run this Notebook ... That's it ! 😎
+
 (When it asks you to select a python kernel, choose the "**Python 3.10**")
 
 ## ✅ How To Update ?
