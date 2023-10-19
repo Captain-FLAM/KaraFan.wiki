@@ -1,6 +1,6 @@
 ## ✅ For Audiophiles
 
-![](images/Settings_Audiophiles.png)
+There is **Presets** in KaraFan since the version 4.4
 
 ## ✅ For Testing combinations
 
