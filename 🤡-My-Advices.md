@@ -7,6 +7,14 @@
 
   [![Audacity Spectrogram](images/Advice_Spectrogram_mini.jpg)](images/Advice_Spectrogram.jpg)
 
+- You will **NEVER reach heaven** with these kind of audio files :
+
+  ![Bad Track 1](images/Bad_Track_01.png)
+
+  ![Bad Track 2](images/Bad_Track_02.jpg)
+
+The first is too clipped & distorted, and the second is too compressed & filtered.
+
 ## For **testing** :
 
 1. Choose a very hard song that you've failed to separate before and that you know by heart.
