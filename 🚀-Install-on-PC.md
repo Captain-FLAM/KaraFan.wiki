@@ -2,16 +2,6 @@ You can run KaraFan with [**any Frontends** that support Jupyter widgets](https:
 
 Your **CONFIGURATION** will be saved each time you click the « **Start** » button.
 
-## ![Bas Curtiz](images/Team_Bas_Curtiz_mini.png) How to install locally (from scratch)
-
-There is a quick (too fast) video tutorial on **YouTube**  :
-
-### [**How to install locally**](https://www.youtube.com/watch?v=uWJvMzu5EyA) - made by &copy; **Bas Curtiz**
-
-Thanks ! 🥰
-
-----
-
 I've developed this project with **GUI** in mind and it works on your PC :
 
 ## 📦 **Prerequisites**
@@ -74,6 +64,16 @@ py -3.10 KaraFan.pyw
 That's it, Enjoy !! 😎
 
 ## ✅ For Devs (VS Code)
+
+### ![Bas Curtiz](images/Team_Bas_Curtiz_mini.png) How to install locally (from scratch)
+
+There is a quick (too fast) video tutorial on **YouTube**  :
+
+### [**How to install locally**](https://www.youtube.com/watch?v=uWJvMzu5EyA) - made by &copy; **Bas Curtiz**
+
+Thanks ! 🥰
+
+----
 
 1️⃣ Install [Visual Studio Code](https://code.visualstudio.com/)
 
