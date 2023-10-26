@@ -20,7 +20,7 @@ You need to install first :
 
 - [**Python 3.10**](https://www.python.org/downloads/release/python-31011/)  (pyTorch **CUDA** doesn't work yet with 3.11 !)
 
-If you already have another versions of Python installed, you will have to :
+If you already have **another** versions of Python installed, you will have to :
 
 - Be sure to check the option « Install (py) **launcher** for all users »
 - Replace the command « python » by « **py -3.10** » in the following instructions.
@@ -49,7 +49,7 @@ But you will have to download & unzip the zip file again each time you want to u
 - Windows :
 
 ```bash
-Install.bat
+Win_Install.bat
 ```
 
 - Linux / Mac :  
@@ -61,7 +61,19 @@ pip3.10 install -r requirements.txt
 pip3.10 install -r requirements_PC.txt
 ```
 
-## ✅ with Visual Studio **Code**
+## ✅ For Users
+
+1️⃣ Double-click on **KaraFan.pyw** if you have **only** installed **Python 3.10**.
+
+or if you have **several versions** of Python installed execute this command line in a shell :
+
+```bash
+py -3.10 KaraFan.pyw
+```
+
+That's it, Enjoy !! 😎
+
+## ✅ For Devs (VS Code)
 
 1️⃣ Install [Visual Studio Code](https://code.visualstudio.com/)
 

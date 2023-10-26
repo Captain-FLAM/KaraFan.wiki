@@ -1,4 +1,34 @@
-This 12th of September 2023, I've receveid my first compliment from one of KaraFan's users : **SCRFilms** (on Discord) :
+## With the last **KaraFan 4.5** ...
+
+... people just started to become crazy & aware of the **KaraFan's power** :
+
+**greg.music.friends** - 22/10/2023
+
+> Karafan 4.5 is Amazing !!!!! 
+>
+> I obtained a very good result on a title which has always been complicated to separate!!
+> The main problem is the violin which tends to start in both VOICE and INSTRUMENTAL parts instead of INSTRUMENTAL alone!
+>
+> Karafan 4.5 passed the challenge, where all the other models I tested failed
+>
+> Well done Captain Flam! ✅ 😍
+
+**Sam Hocking** - 22/10/2023
+
+> I like your results, they compare very closely to my best efforts using what I know, so it's a definite time saver. Thanks for making it.
+
+**kippespatel** - 26/10/2023
+
+> I been playing with karafan, man o man.
+> The instrumental quality is so damn crisp and clean, it blows
+> Every other instrumental separation tool out the water.
+> Good shit, bro 💯🐐🐐
+
+----
+
+## Starts with an older version ...
+
+This 12th of September 2023, I've receveid my first compliment from one of KaraFan users : **SCRFilms** (on Discord) :
 
 > It's weird why Source Separation Ratio (SSR) doesn't exist, it is also a big part of defining quality.  
 > Like how well the model separates from it's original signal, how often it false detects other instruments, and stuffs.  

@@ -46,6 +46,24 @@ by e.g :
 
 It will re-process only 3 & 4 and load 1 & 2 instead of re-processing it ... got it ?
 
+## KILL Infra-Bass
+
+Let me tell you a fairy-tale :
+
+Once upon a time, when I was younger, I did some Tekno Parties with few DJ's friends of mine, and we were experimenting with Infra-sounds (below 20 Hz).  
+You can't hear these frequencies, but your body can !!  
+We were playing on big stages (often in natural spaces) with 1.000 watts speakers (~ 6-12)  
+
+This is the results of our experiments :
+
+- If you play certain freqs a long time, people start being sick : vomiting everywhere, faint, etc ...
+- ... but if you play a short time, and time to time, people feel strange : heat in their bodies, heart beating differently, etc ...
+
+The main advantage in our case, is that if you remove these useless frequencies, it leaves more space to others ! 😉
+
+P.S 1 : I won't give you the freqs that will make your friends sick !! 😛  
+P.S 2 : I remove the freq below 18 Hz, normally you won't notice it ... but tell me.
+
 ## « SRS » - Soprano mode
 
 Option to use the soprano mode as a model bandwidth extender to make narrowband models fullband. (At least those with a cutoff between 14 Khz - 17.5 Khz).
