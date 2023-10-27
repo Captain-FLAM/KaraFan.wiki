@@ -16,11 +16,11 @@ Be sure to check these options :
 
 ![](images/Install_Python_2.png)
 
-## ![Bas Curtiz](images/Team_Bas_Curtiz_mini.png) How to install locally (from scratch) ?
+## 🎯 How to install locally (from scratch) ?
 
 There is a quick video tutorial on **YouTube**  :
 
-### [**How to install locally**](https://www.youtube.com/watch?v=uWJvMzu5EyA) - made by &copy; **Bas Curtiz**
+<big><big>[**How to install locally**](https://www.youtube.com/watch?v=uWJvMzu5EyA) - made by &copy; **Bas Curtiz**</big></big>
 
 ----
 

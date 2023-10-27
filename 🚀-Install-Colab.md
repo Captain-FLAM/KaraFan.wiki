@@ -2,11 +2,11 @@ Your **CONFIGURATION** will be saved each time you click the « **Start** » but
 
 I've developed this project with **GUI** in mind and it works on Colab :
 
-## ![Bas Curtiz](images/Team_Bas_Curtiz_mini.png) How to install ?
+## 🎯 How to install ?
 
 There is a quick video tutorial on **YouTube**  :
 
-### [**How to install on Colab**](https://www.youtube.com/watch?v=XZAF2rzc2Q4) - made by &copy; **Bas Curtiz**
+<big><big>[**How to install on Colab**](https://www.youtube.com/watch?v=XZAF2rzc2Q4) - made by &copy; **Bas Curtiz**</big></big>
 
 ----
 
