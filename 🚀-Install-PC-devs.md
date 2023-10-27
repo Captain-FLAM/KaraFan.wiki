@@ -10,10 +10,19 @@ You need to install first :
 
 - [**Python 3.10**](https://www.python.org/downloads/release/python-31011/)  (pyTorch **CUDA** doesn't work yet with 3.11 !)
 
-If you already have **another** versions of Python installed, you will have to :
+Be sure to check these options :
 
-- Be sure to check the option « Install (py) **launcher** for all users »
-- Replace the command « python » by « **py -3.10** » in the following instructions.
+![](images/Install_Python_1.png)
+
+![](images/Install_Python_2.png)
+
+## ![Bas Curtiz](images/Team_Bas_Curtiz_mini.png) How to install locally (from scratch) ?
+
+There is a quick video tutorial on **YouTube**  :
+
+### [**How to install locally**](https://www.youtube.com/watch?v=uWJvMzu5EyA) - made by &copy; **Bas Curtiz**
+
+----
 
 ## ✅ Installation
 
@@ -51,37 +60,14 @@ pip3.10 install -r requirements.txt
 pip3.10 install -r requirements_PC.txt
 ```
 
-## ✅ For Users
 
-1️⃣ Double-click on **KaraFan.pyw** if you have **only** installed **Python 3.10**.
+4️⃣ Install [Visual Studio Code](https://code.visualstudio.com/)
 
-or if you have **several versions** of Python installed execute this command line in a shell :
+5️⃣ Install the [Jupyter extension](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
 
-```bash
-py -3.10 KaraFan.pyw
-```
+6️⃣ Double-click on **VSCode.code-workspace** -> This will open the « KaraFan » project with Visual Studio Code
 
-That's it, Enjoy !! 😎
-
-## ✅ For Devs (VS Code)
-
-### ![Bas Curtiz](images/Team_Bas_Curtiz_mini.png) How to install locally (from scratch)
-
-There is a quick (too fast) video tutorial on **YouTube**  :
-
-### [**How to install locally**](https://www.youtube.com/watch?v=uWJvMzu5EyA) - made by &copy; **Bas Curtiz**
-
-Thanks ! 🥰
-
-----
-
-1️⃣ Install [Visual Studio Code](https://code.visualstudio.com/)
-
-2️⃣ Install the [Jupyter extension](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
-
-3️⃣ Double-click on **VSCode.code-workspace** -> This will open the « KaraFan » project with Visual Studio Code
-
-4️⃣ Open **KaraFan.ipynb** and run this Notebook ... That's it ! 😎
+7️⃣ Open **KaraFan.ipynb** and run this Notebook ... That's it ! 😎
 
 (When it asks you to select a python kernel, choose the "**Python 3.10**")
 
@@ -109,12 +95,6 @@ python -m App.setup
 
 What else ... ?
 
-## ✅ Nothing goes right ?
-
-Take a look at this [**Video Tutorial**](https://www.youtube.com/watch?v=XZAF2rzc2Q4) - Made by one Fan of KaraFan : **Bas Curtiz** - 🥰
-
-----
-
 ## ✅ Update with a command line
 
 **ONLY** if you have **Git** installed !
@@ -122,7 +102,7 @@ Take a look at this [**Video Tutorial**](https://www.youtube.com/watch?v=XZAF2rz
 1️⃣ Go inside the folder « KaraFan » then execute :
 
 ```bash
-python -m App.setup
+py -3.10 -m App.setup
 ```
 
 ----

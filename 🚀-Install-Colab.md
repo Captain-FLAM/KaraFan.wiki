@@ -2,6 +2,14 @@ Your **CONFIGURATION** will be saved each time you click the « **Start** » but
 
 I've developed this project with **GUI** in mind and it works on Colab :
 
+## ![Bas Curtiz](images/Team_Bas_Curtiz_mini.png) How to install ?
+
+There is a quick video tutorial on **YouTube**  :
+
+### [**How to install on Colab**](https://www.youtube.com/watch?v=XZAF2rzc2Q4) - made by &copy; **Bas Curtiz**
+
+----
+
 ## ✅ Installation
 
 1️⃣ Go there : [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Captain-FLAM/KaraFan/blob/master/KaraFan.ipynb)
@@ -11,7 +19,7 @@ and **copy** this Colab notebook on your Google Drive.
 
 2️⃣ Run your Colab Notebook and authorize the access to your Google Drive ... That's it ! 😎
 
-3️⃣ **Each time** you have finished to process a song or a folder, you have to **Restart** your Colab, as **KaraFan kills the Colab session** at the end to save your credit units.
+3️⃣ If you want to **save your credit units**, activate the **[ This is the end... ]** option and **KaraFan will kill the Colab session** at the end of the process .
 
 **IMPORTANT** :  
 If the **system disconnects** while saving an audio file, you will need to delete this file before restarting Colab, as the saved file may be incomplete !!  
