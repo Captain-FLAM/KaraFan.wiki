@@ -42,7 +42,7 @@ pip3.10 install -r requirements_PC.txt
 
 4️⃣ Double-click on **KaraFan.pyw** if you have **only** installed **Python 3.10**.
 
-or if you have **several versions** of Python installed execute this command line in a shell :
+or if you have **several versions** of Python installed execute this command :
 
 ```bash
 py -3.10 KaraFan.pyw
