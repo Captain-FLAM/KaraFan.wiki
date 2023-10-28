@@ -54,8 +54,6 @@ That's it, Enjoy !! 😎
 
 **At the INSTALL step**, if you didn't install **Git** and you didn't **clone the repository**, you will have to download & unzip the source code file again & again each time you want to update the project when a new version is available.
 
-<big><big>- with a command line in a shell :</big></big>
-
 1️⃣ Go inside the folder « KaraFan » and execute the following command :
 
 ```bash

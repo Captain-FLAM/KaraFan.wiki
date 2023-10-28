@@ -20,7 +20,7 @@ Be sure to check these options :
 
 There is a quick video tutorial on **YouTube**  :
 
-<big><big>[**How to install locally**](https://www.youtube.com/watch?v=uWJvMzu5EyA) - made by &copy; **Bas Curtiz**</big></big>
+[**How to install locally**](https://www.youtube.com/watch?v=uWJvMzu5EyA) - made by &copy; **Bas Curtiz**
 
 ----
 
@@ -77,7 +77,7 @@ pip3.10 install -r requirements_PC.txt
 
 **ELSE :**
 
-### - with Visual Studio **Code**
+### With Visual Studio Code :
 
 1️⃣ **After** the Automagic Update, **Restart** the notebook
 
@@ -85,25 +85,17 @@ pip3.10 install -r requirements_PC.txt
 
 2️⃣ Run the Notebook **AGAIN** ... That's it ! 😎
 
-### - with a command line in a shell :
+### With a command line in a shell :
+
+**ONLY** if you have **Git** istalled !
 
 1️⃣ Go inside the folder « KaraFan » and execute the following command :
 
 ```bash
-python -m App.setup
+py -3.10 -m App.setup
 ```
 
 What else ... ?
-
-## ✅ Update with a command line
-
-**ONLY** if you have **Git** installed !
-
-1️⃣ Go inside the folder « KaraFan » then execute :
-
-```bash
-py -3.10 -m App.setup
-```
 
 ----
 

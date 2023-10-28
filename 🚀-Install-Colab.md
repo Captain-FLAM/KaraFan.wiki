@@ -6,7 +6,7 @@ I've developed this project with **GUI** in mind and it works on Colab :
 
 There is a quick video tutorial on **YouTube**  :
 
-<big><big>[**How to install on Colab**](https://www.youtube.com/watch?v=XZAF2rzc2Q4) - made by &copy; **Bas Curtiz**</big></big>
+[**How to install on Colab**](https://www.youtube.com/watch?v=XZAF2rzc2Q4) - made by &copy; **Bas Curtiz**
 
 ----
 
