@@ -1,5 +1,7 @@
 ## 📖 Table of Contents
 
+### 🧛 [NEVER TRUST ANYONE !](wiki/🧛-NEVER-TRUST-ANYONE-!.md)
+
 ### 🚀 INSTALL
 
 - on [**Your PC**](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%9A%80-Install-PC-users) for Users

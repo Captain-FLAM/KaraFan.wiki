@@ -1,16 +1,24 @@
 @echo off
 
 REM Install works only with ADMIN rights !!
+net session > nul
+if %errorLevel% neq 0 (
+	echo.
+	echo ERROR : You must launch "Install.bat" with ADMIN rights to install KaraFan !!
+	goto End
+)
 
 set VERSION=3.11
 set PYTHON=python-3.11.6-amd64.exe
+set DOWNLOAD=https://www.python.org/ftp/python/3.11.6/%PYTHON%
 
 REM Download & Install Python if not exist
-if not exist %PYTHON% (
+if not exist "%~dp0%PYTHON%" (
 	echo.
-	echo FIRST : Install correct version of Python
+	echo FIRST : Install correct Version of Python from https://www.python.org
+	echo ...... and with correct Parameters !!
 	
-	bitsadmin.exe /transfer "Download Python" https://www.python.org/ftp/python/3.11.6/%PYTHON% "%~dp0%PYTHON%"
+	bitsadmin.exe /transfer "Download Python" %DOWNLOAD% "%~dp0%PYTHON%"
 	if errorlevel 1 (
 		echo.
 		echo ERROR : Unable to download "%PYTHON%" !
@@ -34,21 +42,14 @@ if not exist %PYTHON% (
 	if errorlevel 1 goto Easy
 	
 	:Easy
-	%PYTHON% SimpleInstall=1 SimpleInstallDescription="Python for KaraFan - by Captain FLAM" InstallAllUsers=1 CompileAll=1 PrependPath=1 Include_doc=0 Include_launcher=1 InstallLauncherAllUsers=1 Include_tcltk=0 Include_test=0
+	"%~dp0%PYTHON%" SimpleInstall=1 SimpleInstallDescription="Python for KaraFan - by Captain FLAM" InstallAllUsers=0 CompileAll=1 PrependPath=1 Include_doc=0 Include_launcher=1 InstallLauncherAllUsers=1 Include_tcltk=0 Include_test=0
 	goto Next
 	
 	:Custom
-	%PYTHON% InstallAllUsers=1 CompileAll=1 PrependPath=1 Include_doc=0 Include_launcher=1 InstallLauncherAllUsers=1 Include_tcltk=0 Include_test=0
+	"%~dp0%PYTHON%" InstallAllUsers=0 CompileAll=1 PrependPath=1 Include_doc=0 Include_launcher=1 InstallLauncherAllUsers=1 Include_tcltk=0 Include_test=0
 )
 
 :Next
-
-REM Dependencies needed at first !
-echo.
-echo Install First dependencies
-echo.
-py -%VERSION% -m pip install -q --upgrade pip
-py -%VERSION% -m pip install -q requests
 
 REM Download & Install Microsoft Visual C++ 2015-2019 (x64) if it is not installed
 REM **  Needed for PyTorch CUDA  **
@@ -64,7 +65,7 @@ if not exist "C:\Windows\System32\msvcp140.dll" (
 		goto End
 	)
 	
-	vc_redist.x64.exe /install /quiet /norestart
+	"%~dp0vc_redist.x64.exe" /install /quiet /norestart
 
 	if errorlevel 1 (
 		echo.
@@ -74,25 +75,34 @@ if not exist "C:\Windows\System32\msvcp140.dll" (
 )
 
 REM Download Setup if not exist
-if not exist Setup.py (
+if not exist "%~dp0Setup.py" (
 	echo.
 	echo Downloading "Setup.py"
 	
-	bitsadmin.exe /transfer "Download Setup" https://github.com/Captain-FLAM/KaraFan/wiki/Data/Setup.py "%~dp0Setup.py"
+	bitsadmin.exe /transfer "Download SETUP" https://github.com/Captain-FLAM/KaraFan/wiki/Data/Setup.py "%~dp0Setup.py"
 	if errorlevel 1 (
 		echo.
 		echo ERROR : Unable to download "Setup.py" !
 		goto End
 	)
+	REM Replace owner of Setup.py to Current User
+	takeown /S "%COMPUTERNAME%" /U "%USERNAME%" /F "%~dp0Setup.py" > nul
+	icacls "%~dp0Setup.py" /setowner "%USERNAME%" /T > nul
 )
 
-REM Install KaraFan
-py -%VERSION% Setup.py
+echo.
+echo Well done !
+echo Ecosystem is ready to install KaraFan...
+echo.
+echo Now, you have to execute "Setup.py" to install KaraFan !!
+echo (as a Normal User : YOU !)
+echo.
+echo Simply double-click on "Setup.py".
 
 REM Remove installer files
-del %PYTHON% > nul
-del vc_redist.x64.exe > nul
-del Install.bat > nul
+del "%~dp0%PYTHON%" > nul
+del "%~dp0vc_redist.x64.exe" > nul
+del "%~dp0Install.bat" > nul
 
 :End
 echo.

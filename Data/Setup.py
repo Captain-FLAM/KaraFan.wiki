@@ -1,21 +1,23 @@
+#! python3.11
+
 #   MIT License - Copyright (c) 2023 - Captain FLAM
 #
 #   https://github.com/Captain-FLAM/KaraFan
 
-import os, platform, requests, shutil, subprocess, tempfile, zipfile
+import os, platform, shutil, subprocess, tempfile, zipfile
 
 #*************************************************
 #****        DEBUG  ->  for DEVELOPERS        ****
 #*************************************************
 
-# Change to True if you're running on your PC (not in Visual Studio Code)
-# ... and you don't want Auto-Updates !!
+# Change to True if you don't want Auto-Updates !!
 
 I_AM_A_DEVELOPER = False
 
 #*************************************************
 
 PYTHON		= "3.11"
+CUDA		= "cu118"
 SYSTEM		= platform.system()
 PIP			= ["py", "-" + PYTHON, "-m", "pip"] if SYSTEM == 'Windows' else ["python" + PYTHON, "-m", "pip"]
 
@@ -43,16 +45,26 @@ def on_rm_error(func, path, exc_info):
 try:
 	print('\nWelcome to the "KaraFan" Setup !\n')
 
-	# Create missing folders
-	user_folder = os.path.join(Gdrive, "KaraFan_user")
-	os.makedirs(user_folder, exist_ok=True)
-	os.makedirs(os.path.join(user_folder, "Models"), exist_ok=True)
-
 	# Temporary fix for old KaraFan < 5.1
 	old_version = os.path.join(Gdrive, "KaraFan-master")
 	if os.path.exists(old_version):
 		shutil.rmtree(old_version, onerror = on_rm_error)
 		
+	# Install Python dependency needed : "requests"
+	try:
+		import requests
+	except ImportError:
+		try:
+			subprocess.run(PIP + ["install", "requests"], text=True, capture_output=True, check=True)
+			import requests
+		except subprocess.CalledProcessError as e:
+			raise Exception("Error during Install Python dependency : requests !", e.stderr, e.stdout)
+
+	# Create missing folders
+	user_folder = os.path.join(Gdrive, "KaraFan_user")
+	os.makedirs(user_folder, exist_ok=True)
+	os.makedirs(os.path.join(user_folder, "Models"), exist_ok=True)
+
 	# Get the latest version
 	try:
 		response = requests.get(Version_url)
@@ -111,9 +123,6 @@ try:
 				# Rename the new folder
 				shutil.move(os.path.join(Gdrive, "KaraFan-" + Git_version), Project)
 
-				# Delete the "Setup" inside
-				os.remove(os.path.join(Project, "Setup.py"))
-
 				# Copy the "KaraFan.pyw" to the Parent directory
 				shutil.copyfile(Project + os.path.sep + "KaraFan.pyw", os.path.dirname(Project) + os.path.sep + "KaraFan.pyw")
 			else:
@@ -171,31 +180,31 @@ try:
 		raise Exception("Error during Install dependencies !", e.stderr, e.stdout)
 
 	Install = False
-	Version = "cu118"
 
 	try:
 		import torch
-		if not "+" + Version in torch.__version__ and SYSTEM != 'Darwin':
+		if not "+" + CUDA in torch.__version__ and SYSTEM != 'Darwin':
 			subprocess.run(PIP + ["uninstall", "-y", "torch"], text=True, capture_output=True, check=True)
 			Install = True
 	except ImportError:
 		Install = True  # Torch not installed
 
 	if Install:
-		print('Installing "PyTorch CUDA"... It will take a long time... Be patient !')
+		print('Installing "PyTorch CUDA"... It will take a long time... Be patient !\n')
 		try:
 			# MPS acceleration is available on MacOS 12.3+
 			if SYSTEM == 'Darwin':
 				subprocess.run(PIP + ["install", "torch"], text=True, check=True)
 			else:
-				subprocess.run(PIP + ["install", "torch", "--index-url", PyTorch + Version], text=True, check=True)
+				subprocess.run(PIP + ["install", "torch", "--index-url", PyTorch + CUDA], text=True, check=True)
 			
 		except subprocess.CalledProcessError as e:
 			raise Exception('Error during Install "PyTorch CUDA" !', e.stderr, e.stdout)
 
 	# Every step succeeded !
-	print("\nInstallation done !\n")
-	print('You can now run KaraFan by launching "KaraFan.pyw" !\n')
+	print("\nEverything is Fine !\n")
+	print('You can now run KaraFan by launching "KaraFan.pyw"\n')
+	print('Simply double-click on it !\n')
 
 except KeyboardInterrupt:
 	print("\nInstallation Aborted !\n")

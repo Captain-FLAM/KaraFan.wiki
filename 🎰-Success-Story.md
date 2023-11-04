@@ -1,4 +1,4 @@
-## With the last **KaraFan 4.5** ...
+## Starting from **KaraFan 4.5** ...
 
 ... people just started to become crazy & aware of the **KaraFan's power** :
 
@@ -24,9 +24,33 @@
 > Every other instrumental separation tool out the water.
 > Good shit, bro 💯🐐🐐
 
+## Awarded ! 🥇
+
+**For your information :**
+
+Anjok is **THE BIG BOSS** of all of us. 🥇  
+He's the creator of **Ultimate Vocal Remover 5** (UVR).  
+He has trained (with Aufr33) the majority of **MDX A.I models** that we can use as the last state of Art !
+
+So, I am very grateful for his glowing comment :
+
+**Anjok** - 03/11/2023
+
+> I did a deep dive into KaraFan and compared the results to those in UVR using different settings. I tested on several genre types with all the presets, and here's what I found.
+>
+> - KaraFan does a great job leveraging the models to minimize bleed. However, some tracks I tested did have more unwanted vocal bleed in the instrumental than UVR. Some results were similar to UVR using Max Spec or Average in ensemble mode. Though looking at the code, I can see KaraFan implemented a clever, nuanced approach to minimize bleeding with the ensemble code, which includes pitch shifting, high/low pass filters, etc. That implementation did give better results for some tracks I tested.
+> - For non-MDX23C models, I noticed that KaraFan relies on the older chunking method instead of using batch mode with the native chunks the model uses (basically, it's double chunking, which I found hurt results when UVR used this method in the past). KaraFan could improve if that was implemented.
+> - Overall, your mileage will vary depending on the track you are processing. If you don't get your desired result from UVR, use KaraFan and vice versa. Between KaraFan & UVR, there are many different ways to get good results.
+> - For some tracks, one of the biggest hurdles, it seems, is getting more "official" sounding instrumentals that don't sound muddy. I've actually been cooking up a new way to fix this that involves filling in the spectral holes with generated data. It's still a work in progress, but so far, my results have been promising for heavier music (metal, hard rock, etc.), where this issue is more pronounced.
+>
+> I'll be releasing some new models soon, including Inst HQ 4.  
+> So, I'm excited to see how KaraFan leverages those to get good results. 
+>
+> **@Captain FLAM : Keep up the good work!** 👍
+
 ----
 
-## Starts with an older version ...
+## with an older version ...
 
 This 12th of September 2023, I've receveid my first compliment from one of KaraFan users : **SCRFilms** (on Discord) :
 
@@ -40,7 +64,7 @@ This 12th of September 2023, I've receveid my first compliment from one of KaraF
 > **MDX23C 8k FFT** usually have around **-70dB separation ratio**, but for **KaraFan, it's beyond 120dB** or in short mutes the signal **which is insane !**
 
 We were talking about **SDR score** that define the quality of the separation.  
-... and « MDX23C 8k FFT » was actually the BEST model with high SDR score !!
+... and « MDX23C 8k FFT » is actually the BEST model with highest SDR score !!
 
 But ... I'm only talking aboout HIFI quality for my ears ... once again.
 
@@ -48,6 +72,6 @@ And also :
 
 I answered **Bas Curtiz** (who made the SDR tests, thanks to him !) in private message :
 
-> I could trick the SDR algo if I would 😉
+> I could trick the SDR algorithm if I would 😉
 
-Remember all of you : I'm a (white hat) hacker ...
+Remember all of you : I'm a hacker ... (white hat)
