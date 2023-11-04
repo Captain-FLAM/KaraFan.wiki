@@ -10,9 +10,9 @@ KaraFan is **very easy** to install :
 
 2️⃣ **Download** the Install for your system and **Put it** in the folder you have chosen :
 
-- **[Windows](wiki/Data/Install.bat)**
-- **[Linux](wiki/Data/Install.sh) &nbsp;--> untested !**
-- **[Mac](wiki/Data/Install.command) &nbsp;&nbsp;&nbsp;--> in progress !**
+- **[Windows](Data/Install.bat)**
+- **[Linux](Data/Install.sh) &nbsp;--> untested !**
+- **[Mac](Data/Install.command) &nbsp;&nbsp;&nbsp;--> in progress !**
 
 
 3️⃣ **Run** the Install : it will do all the dirty cheat for you !

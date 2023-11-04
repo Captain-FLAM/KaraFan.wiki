@@ -1,6 +1,6 @@
 ## 📖 Table of Contents
 
-### 🧛 [NEVER TRUST ANYONE !](wiki/🧛-NEVER-TRUST-ANYONE-!.md)
+### 🧛 [NEVER TRUST ANYONE !](🧛-NEVER-TRUST-ANYONE-!)
 
 ### 🚀 INSTALL
 
