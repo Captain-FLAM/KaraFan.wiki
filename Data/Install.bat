@@ -12,8 +12,28 @@ set VERSION=3.11
 set PYTHON=python-3.11.6-amd64.exe
 set DOWNLOAD=https://www.python.org/ftp/python/3.11.6/%PYTHON%
 
-REM Download & Install Python if not exist
-if not exist "%~dp0%PYTHON%" (
+echo.
+echo Choose your installation for Python & Microsoft Visual C++ (x64) :
+echo.
+echo 1. FORCE Install ALL
+echo 2. Install only if not already installed
+echo Q. Quit
+echo.
+
+choice /N /C 12Q /M "Your choice --> "
+
+if errorlevel 3 goto End
+if errorlevel 1 set FORCE_INSTALL=1
+if errorlevel 2 set FORCE_INSTALL=0
+
+REM Check if Python is already installed AND if the version is correct
+if %FORCE_INSTALL% equ 0 (
+	py -%VERSION% -V > nul
+) else (
+    set errorlevel=1
+)
+
+if %errorLevel% neq 0 (
 	echo.
 	echo FIRST : Install correct Version of Python from https://www.python.org
 	echo ...... and with correct Parameters !!
@@ -26,13 +46,11 @@ if not exist "%~dp0%PYTHON%" (
 	)
 	
 	echo.
-	echo Choose your installation type :
+	echo Choose your Python installation type :
 	echo.
 	echo 1. Easy Install
-	echo 2. Custom Install
+	echo 2. Install in a Custom Path
 	echo Q. Quit
-	echo.
-	echo Choose 2 if you want to change the installation path.
 	echo.
 	
 	choice /N /C 12Q /M "Your choice --> "
@@ -51,14 +69,24 @@ if not exist "%~dp0%PYTHON%" (
 
 :Next
 
-REM Download & Install Microsoft Visual C++ 2015-2019 (x64) if it is not installed
+REM Download & Install Microsoft Visual C++ (x64) if it is not installed
 REM **  Needed for PyTorch CUDA  **
 
-if not exist "C:\Windows\System32\msvcp140.dll" (
+if %FORCE_INSTALL% equ 0 (
+	if exist "C:\Windows\System32\msvcp140.dll" (
+		set errorlevel=0
+	) else (
+		set errorlevel=1
+	)
+) else (
+    set errorlevel=1
+)
+
+if %errorLevel% neq 0 (
 	echo.
-	echo SECOND : Install "Microsoft Visual C++ 2015-2019 (x64)"
+	echo SECOND : Install "Microsoft Visual C++ 2015-2022 (x64)"
 	
-	bitsadmin.exe /transfer "Download Microsoft Visual C++ 2015-2019 (x64)" https://aka.ms/vs/16/release/vc_redist.x64.exe "%~dp0vc_redist.x64.exe"
+	bitsadmin.exe /transfer "Download Microsoft Visual C++ 2015-2022 (x64)" https://aka.ms/vs/17/release/vc_redist.x64.exe "%~dp0vc_redist.x64.exe"
 	if errorlevel 1 (
 		echo.
 		echo ERROR : Unable to download "vc_redist.x64.exe" !
@@ -74,21 +102,18 @@ if not exist "C:\Windows\System32\msvcp140.dll" (
 	)
 )
 
-REM Download Setup if not exist
-if not exist "%~dp0Setup.py" (
+echo.
+echo Downloading "Setup.py"
+
+bitsadmin.exe /transfer "Download SETUP" https://github.com/Captain-FLAM/KaraFan/wiki/Data/Setup.py "%~dp0Setup.py"
+if errorlevel 1 (
 	echo.
-	echo Downloading "Setup.py"
-	
-	bitsadmin.exe /transfer "Download SETUP" https://github.com/Captain-FLAM/KaraFan/wiki/Data/Setup.py "%~dp0Setup.py"
-	if errorlevel 1 (
-		echo.
-		echo ERROR : Unable to download "Setup.py" !
-		goto End
-	)
-	REM Replace owner of Setup.py to Current User
-	takeown /S "%COMPUTERNAME%" /U "%USERNAME%" /F "%~dp0Setup.py" > nul
-	icacls "%~dp0Setup.py" /setowner "%USERNAME%" /T > nul
+	echo ERROR : Unable to download "Setup.py" !
+	goto End
 )
+REM Replace owner of Setup.py to Current User
+takeown /S "%COMPUTERNAME%" /U "%USERNAME%" /F "%~dp0Setup.py" > nul
+icacls "%~dp0Setup.py" /setowner "%USERNAME%" /T > nul
 
 echo.
 echo Well done !
@@ -102,7 +127,6 @@ echo Simply double-click on "Setup.py".
 REM Remove installer files
 del "%~dp0%PYTHON%" > nul
 del "%~dp0vc_redist.x64.exe" > nul
-del "%~dp0Install.bat" > nul
 
 :End
 echo.

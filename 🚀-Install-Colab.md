@@ -47,7 +47,7 @@ After installation, you'll find new folders at the root of your Google Drive wit
 
 | Folder | Function |
 | ------ | -------- |
-| / KaraFan-master | For **local** install or if you are a Colab **Developer** |
+| / KaraFan-master | If you are a **Developer** and set the **option to True** in the notebook |
 | / KaraFan_user | where config files are saved |
 | / KaraFan_user / Models | Where all the models are stored |
 | / KaraFan_user / Multi_Song | If you want to test SDR with your own recipes |

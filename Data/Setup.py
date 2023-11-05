@@ -47,9 +47,8 @@ try:
 
 	# Temporary fix for old KaraFan < 5.1
 	old_version = os.path.join(Gdrive, "KaraFan-master")
-	if os.path.exists(old_version):
-		shutil.rmtree(old_version, onerror = on_rm_error)
-		
+	if os.path.exists(old_version):  shutil.move(old_version, Project)
+	
 	# Install Python dependency needed : "requests"
 	try:
 		import requests
@@ -65,32 +64,34 @@ try:
 	os.makedirs(user_folder, exist_ok=True)
 	os.makedirs(os.path.join(user_folder, "Models"), exist_ok=True)
 
-	# Get the latest version
-	try:
-		response = requests.get(Version_url)
-		if response.status_code == requests.codes.ok:
-			Git_version = response.text.split('\n')[0].replace("# Version", "").strip()
-		else:
-			raise Exception("Unable to check version on GitHub ! Maybe you're behind a firewall ?")
-	except ValueError as e:
-		raise Exception("Error when processing data !", e.stderr, e.stdout)
-	except requests.exceptions.ConnectionError as e:
-		raise Exception("Connection error while trying to fetch version !")
+	# Auto-Magic update !
 
 	Install = False
-
 	if not os.path.exists(Project):
 		Install = True  # First install !
-	else:
-	# Auto-Magic update !
+	else:		
+		# Get the latest version on GitHub
+		try:
+			response = requests.get(Version_url)
+			if response.status_code == requests.codes.ok:
+				Git_version = response.text.split('\n')[0].replace("# Version", "").strip()
+			else:
+				raise Exception("Unable to check version on GitHub ! Maybe you're behind a firewall ?")
+		except ValueError as e:
+			raise Exception("Error when processing data !", e.stderr, e.stdout)
+		except requests.exceptions.ConnectionError as e:
+			raise Exception("Connection error while trying to fetch version !")
+
 		# Get local version
 		with open(os.path.join(Project, "App", "__init__.py"), "r") as version_file:
 			Version = version_file.readline().replace("# Version", "").strip()
+		
 		if Version and Git_version:
 			if Git_version > Version:
 				print(f'A new version of "KaraFan" is available : {Git_version} !')
 				
-				if I_AM_A_DEVELOPER:
+				# Check if it was installed by "Git"
+				if I_AM_A_DEVELOPER or os.path.exists(os.path.join(Project, ".git")):
 					print("\nYou have to download the new version manually from :")
 					print( Repository )
 					print("... and extract it in your Project folder.\n")
@@ -124,7 +125,7 @@ try:
 				shutil.move(os.path.join(Gdrive, "KaraFan-" + Git_version), Project)
 
 				# Copy the "KaraFan.pyw" to the Parent directory
-				shutil.copyfile(Project + os.path.sep + "KaraFan.pyw", os.path.dirname(Project) + os.path.sep + "KaraFan.pyw")
+				shutil.copyfile(Project + os.path.sep + "KaraFan.py", os.path.dirname(Project) + os.path.sep + "KaraFan.py")
 			else:
 				raise Exception('Unable to download the latest version of "KaraFan" from GitHub !')
 		except ValueError as e:
@@ -179,8 +180,9 @@ try:
 	except subprocess.CalledProcessError as e:
 		raise Exception("Error during Install dependencies !", e.stderr, e.stdout)
 
+	# Install PyTorch CUDA
+	
 	Install = False
-
 	try:
 		import torch
 		if not "+" + CUDA in torch.__version__ and SYSTEM != 'Darwin':
@@ -203,7 +205,7 @@ try:
 
 	# Every step succeeded !
 	print("\nEverything is Fine !\n")
-	print('You can now run KaraFan by launching "KaraFan.pyw"\n')
+	print('You can now run KaraFan by launching "KaraFan.py"\n')
 	print('Simply double-click on it !\n')
 
 except KeyboardInterrupt:

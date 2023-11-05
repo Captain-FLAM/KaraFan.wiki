@@ -8,22 +8,20 @@ if [ "$EUID" -ne 0 ]; then
     exit 1
 fi
 
-# Check if curl is installed, if not, install it
-if ! command -v curl &> /dev/null; then
-    apt update
-    apt install -y curl
-fi
-
 # Check if Python 3.11 is installed, if not, install it
 if ! command -v "$PYTHON" &> /dev/null; then
     apt update
     apt install -y "$PYTHON"
 fi
 
-# Download Setup.py if it doesn't exist
-if [ ! -f "Setup.py" ]; then
-    curl -o Setup.py https://github.com/Captain-FLAM/KaraFan/wiki/Data/Setup.py
+# Check if curl is installed, if not, install it
+if ! command -v curl &> /dev/null; then
+    apt update
+    apt install -y curl
 fi
 
-# Install KaraFan
-"$PYTHON" Setup.py
+# Download Setup.py
+curl -o Setup.py https://github.com/Captain-FLAM/KaraFan/wiki/Data/Setup.py
+
+# Replace owner of Setup.py to Current User
+chown "$SUDO_USER" Setup.py
