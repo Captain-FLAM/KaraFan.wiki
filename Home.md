@@ -22,7 +22,7 @@
 
 ### 🥣 [My Magic « Recipe »](%F0%9F%A5%A3-My-Magic-%C2%AB-Recipe-%C2%BB.md)
 
-- Step by Step ...
+- Step by Step ... (obsolete : was the first version !)
 
 ### 💡 [Technical Details](%F0%9F%92%A1-Technical-Details.md)
 

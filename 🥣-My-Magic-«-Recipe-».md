@@ -71,7 +71,7 @@ Some steps involve internal operations without generating separate output files.
 
 ----
 
-If you want to **better understand**, you can pursue your reading into : 💡 [Technical Details](https://github.com/Captain-FLAM/KaraFan/wiki/%F0%9F%92%A1-Technical-Details)
+If you want to **better understand**, you can pursue your reading into : 💡 [Technical Details](%F0%9F%92%A1-Technical-Details)
 
 ----
 
