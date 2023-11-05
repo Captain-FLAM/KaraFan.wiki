@@ -55,16 +55,21 @@ You need to install on your system :
 > [!NOTE]
 > On Mac, all programs that use PyTorch (including KaraFan) will run on the **CPU** or **MPS** : it will be **slower** than with a Nvidia GPU.
 
-### Run this « **Install.bat** » file by double-clicking on it.
+Then ...
+
+**RUN** this « **Install.xxx** » file by double-clicking on it.
 
 **It will do all the dirty cheat for you !**
 
-After the installation, there will be two files in the folder you have chosen :
+After the installation, there will be a new file in the folder you have chosen :
 
 - **Setup.py** : for **First Install** and to **Update** the project when a new version is available.
-- **KaraFan.py** : to **Launch** the application.
 
 ### 3️⃣ Run « **Setup.py** » by double-clicking on it.
+
+After the setup, there will be a new file in the folder you have chosen :
+
+- **KaraFan.py** : to **Launch** the application.
 
 ### 4️⃣ Now, you can launch « **KaraFan.py** » by double-clicking on it.
 
