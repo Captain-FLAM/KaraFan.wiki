@@ -48,12 +48,16 @@ KaraFan is **very easy** to install :
 
 ### 💻 **Mac OS X** --> ... *in progress* !
 
-You need to install on your system :
+**DON'T CLICK** on the link above !
+
+You **need to install** manually on your system :
 
 - [**Python 3.11**](https://www.python.org/downloads/macos/) from the official website.
 - Then, download [**Setup.py**](Data/Setup.py) from this wiki and **put it** in the folder you have chosen.
 > [!NOTE]
 > On Mac, all programs that use PyTorch (including KaraFan) will run on the **CPU** or **MPS** : it will be **slower** than with a Nvidia GPU.
+
+----
 
 Then ...
 
