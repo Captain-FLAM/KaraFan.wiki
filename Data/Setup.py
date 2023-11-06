@@ -96,42 +96,6 @@ try:
 		
 		print('"FFmpeg" downloaded.\n')
 
-	os.chdir(Project)  # For pip install
-
-	# Dependencies already installed ?
-	print("Installing dependencies...")
-	try:
-		subprocess.run(PIP + ["install", "-r", "requirements.txt"], text=True, capture_output=True, check=True)
-		subprocess.run(PIP + ["install", "-r", "requirements_PC.txt"], text=True, capture_output=True, check=True)
-		
-		print("Installation done.\n")
-
-	except subprocess.CalledProcessError as e:
-		raise Exception("Error during Install dependencies !", e.stderr, e.stdout)
-
-	# Install PyTorch CUDA
-	
-	Install = False
-	try:
-		import torch
-		if not "+" + CUDA in torch.__version__ and SYSTEM != 'Darwin':
-			subprocess.run(PIP + ["uninstall", "-y", "torch"], text=True, capture_output=True, check=True)
-			Install = True
-	except ImportError:
-		Install = True  # Torch not installed
-
-	if Install:
-		print('Installing "PyTorch CUDA"... It will take a long time... Be patient !\n')
-		try:
-			# MPS acceleration is available on MacOS 12.3+
-			if SYSTEM == 'Darwin':
-				subprocess.run(PIP + ["install", "torch"], text=True, check=True)
-			else:
-				subprocess.run(PIP + ["install", "torch", "--index-url", PyTorch + CUDA], text=True, check=True)
-			
-		except subprocess.CalledProcessError as e:
-			raise Exception('Error during Install "PyTorch CUDA" !', e.stderr, e.stdout)
-
 	# Auto-Magic update !
 
 	# Get the latest version on GitHub
@@ -202,6 +166,42 @@ try:
 			raise Exception("Connection error while trying to connect !")
 		
 		print('"KaraFan" is installed.\n')
+
+	os.chdir(Project)  # For pip install
+
+	# Dependencies already installed ?
+	print("Installing dependencies...")
+	try:
+		subprocess.run(PIP + ["install", "-r", "requirements.txt"], text=True, capture_output=True, check=True)
+		subprocess.run(PIP + ["install", "-r", "requirements_PC.txt"], text=True, capture_output=True, check=True)
+		
+		print("Installation done.\n")
+
+	except subprocess.CalledProcessError as e:
+		raise Exception("Error during Install dependencies !", e.stderr, e.stdout)
+
+	# Install PyTorch CUDA
+	
+	Install = False
+	try:
+		import torch
+		if not "+" + CUDA in torch.__version__ and SYSTEM != 'Darwin':
+			subprocess.run(PIP + ["uninstall", "-y", "torch"], text=True, capture_output=True, check=True)
+			Install = True
+	except ImportError:
+		Install = True  # Torch not installed
+
+	if Install:
+		print('Installing "PyTorch CUDA"... It will take a long time... Be patient !\n')
+		try:
+			# MPS acceleration is available on MacOS 12.3+
+			if SYSTEM == 'Darwin':
+				subprocess.run(PIP + ["install", "torch"], text=True, check=True)
+			else:
+				subprocess.run(PIP + ["install", "torch", "--index-url", PyTorch + CUDA], text=True, check=True)
+			
+		except subprocess.CalledProcessError as e:
+			raise Exception('Error during Install "PyTorch CUDA" !', e.stderr, e.stdout)
 
 	# Every step succeeded !
 	print("\nEverything is Fine !\n")
