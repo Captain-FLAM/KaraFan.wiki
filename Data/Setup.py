@@ -49,20 +49,25 @@ try:
 	old_version = os.path.join(Gdrive, "KaraFan-master")
 	if os.path.exists(old_version):  shutil.move(old_version, Project)
 	
-	# Install Python dependency needed : "requests"
-	try:
-		import requests
-	except ImportError:
-		try:
-			subprocess.run(PIP + ["install", "requests"], text=True, capture_output=True, check=True)
-			import requests
-		except subprocess.CalledProcessError as e:
-			raise Exception("Error during Install Python dependency : requests !", e.stderr, e.stdout)
-
 	# Create missing folders
 	user_folder = os.path.join(Gdrive, "KaraFan_user")
 	os.makedirs(user_folder, exist_ok=True)
 	os.makedirs(os.path.join(user_folder, "Models"), exist_ok=True)
+
+	# Install Python minimal dependencies needed for this script !
+	try:
+		import requests
+		import certifi
+	except ImportError:
+		try:
+			subprocess.run(PIP + ["install", "requests"], text=True, capture_output=True, check=True)
+			import requests
+			import certifi
+		except subprocess.CalledProcessError as e:
+			raise Exception("Error during Install Python dependency : requests !", e.stderr, e.stdout)
+
+	# Set the default certificate authority
+	os.environ['REQUESTS_CA_BUNDLE'] = certifi.where()
 
 	# Auto-Magic update !
 
