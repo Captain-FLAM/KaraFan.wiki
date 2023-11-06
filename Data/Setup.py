@@ -79,7 +79,7 @@ try:
 		try:
 			response = requests.get(Version_url)
 			if response.status_code == requests.codes.ok:
-				Git_version = response.text.replace("# Version", "").strip()
+				Git_version = response.text.splitlines()[0].replace("# Version", "").strip()
 			else:
 				raise Exception("Unable to check version on GitHub ! Maybe you're behind a firewall ?")
 		except ValueError as e:
