@@ -1,7 +1,7 @@
 @echo off
 
 REM Install works only with ADMIN rights !!
-net session > nul
+net session >nul 2>&1
 if %errorLevel% neq 0 (
 	echo.
 	echo ERROR : You must launch "Install.bat" with ADMIN rights to install KaraFan !!
@@ -17,18 +17,20 @@ echo Choose your installation for Python & Microsoft Visual C++ (x64) :
 echo.
 echo 1. FORCE Install ALL
 echo 2. Install only if not already installed
+echo 3. Download only the LAST "Setup.py"
 echo Q. Quit
 echo.
 
 choice /N /C 12Q /M "Your choice --> "
 
-if errorlevel 3 goto End
+if errorlevel 4 goto End
+if errorlevel 3 goto Final
 if errorlevel 1 set FORCE_INSTALL=1
 if errorlevel 2 set FORCE_INSTALL=0
 
 REM Check if Python is already installed AND if the version is correct
 if %FORCE_INSTALL% equ 0 (
-	py -%VERSION% -V > nul
+	py -%VERSION% -V >nul 2>&1
 ) else (
     set errorlevel=1
 )
@@ -102,18 +104,20 @@ if %errorLevel% neq 0 (
 	)
 )
 
-echo.
-echo Downloading "Setup.py"
+:Final
 
-bitsadmin.exe /transfer "Download SETUP" https://github.com/Captain-FLAM/KaraFan/wiki/Data/Setup.py "%~dp0Setup.py"
+echo.
+echo Download the LAST "Setup.py" from GitHub...
+
+bitsadmin.exe /transfer "Download SETUP.py" https://github.com/Captain-FLAM/KaraFan/wiki/Data/Setup.py "%~dp0Setup.py"
 if errorlevel 1 (
 	echo.
 	echo ERROR : Unable to download "Setup.py" !
 	goto End
 )
 REM Replace owner of Setup.py to Current User
-takeown /S "%COMPUTERNAME%" /U "%USERNAME%" /F "%~dp0Setup.py" > nul
-icacls "%~dp0Setup.py" /setowner "%USERNAME%" /T > nul
+takeown /S "%COMPUTERNAME%" /U "%USERNAME%" /F "%~dp0Setup.py" >nul 2>&1
+icacls "%~dp0Setup.py" /setowner "%USERNAME%" /T >nul 2>&1
 
 echo.
 echo Well done !
@@ -125,8 +129,8 @@ echo.
 echo Simply double-click on "Setup.py".
 
 REM Remove installer files
-del "%~dp0%PYTHON%" > nul
-del "%~dp0vc_redist.x64.exe" > nul
+if exist "%~dp0%PYTHON%" del "%~dp0%PYTHON%" >nul
+if exist "%~dp0vc_redist.x64.exe" del "%~dp0vc_redist.x64.exe" >nul
 
 :End
 echo.

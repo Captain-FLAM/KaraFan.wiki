@@ -213,9 +213,7 @@ except KeyboardInterrupt:
 
 except Exception as e:
 	print("")
-	print(e.args[0])
-	if I_AM_A_DEVELOPER and len(e.args) > 1:
-		for line in e.args[1:0]:  print(line)
+	for line in e.args:  print(line)
 	print("")
 
 finally:
