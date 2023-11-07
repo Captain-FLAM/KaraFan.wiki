@@ -10,19 +10,26 @@ KaraFan is **very easy** to install :
 
 ... on your PC where you wish to store the « KaraFan » project and **Go inside it**.
 
-### 2️⃣ Download the Install file
+For **ALL file links below** :
 
-1. **Right-click** on the appropriate link for your system below
+1. **Right-click** on the appropriate link for your system
 2. Choose « Save target link as ... »
 3. Save it **in the folder you have chosen.**
+4. if it's a Zip file, then Unzip it ! 😛
 
-### 💻 **[Windows ►► Install.bat](Data/Install.bat)**
+### 2️⃣ Install Python
 
-> [!NOTE]
-> If you have installed **Python 3.11** before WITHOUT using this Install.bat, you must **uninstall it** before !  
+### 💻 Windows
+
+- [**Install.bat**](Data/Install.zip) *<-- Right-Click , etc...*
+
+**It will do all the dirty cheat for you !**
+
+> [!NOTE]  
+> If you have installed **Python 3.11** before **WITHOUT** using this Install.bat, you must **uninstall it** before !  
 > Even those installed with the **Microsoft Store** !
 
-> [!IMPORTANT]
+> [!IMPORTANT]  
 > On Windows 11, you must **allow** first the execution of the file :
 > 1. Right-click on the file
 > 1. Choose « **Properties** »
@@ -36,56 +43,51 @@ KaraFan is **very easy** to install :
 > ![Run as Administrator](images/Run_as_Administrator.png)
 > 1. Click on the « **Yes** » button
 
-### 💻 **[Linux ►► Install.sh](Data/Install.sh)** --> untested !
+### 💻 Linux --> *untested !*
 
-> [!WARNING]
-> You must change the file permissions and execute it with **Administrator Rights**.
-> Execute the following commands in a terminal :
-> ```bash
-> chmod +x Install.sh
-> sudo ./Install.sh
-> ```
+You have to install it **manually** on your system :
+
+```bash
+sudo apt install -y python3.11
+```
+
+- Then, [**Setup.py**](Data/Setup.py) *<-- Right-Click , etc...*
 
 ### 💻 **Mac OS X** --> ... *in progress* !
 
-**DON'T CLICK** on the link above !
+You have to install it **manually** from the official website : [**Python 3.11**](https://www.python.org/downloads/macos/)
 
-You **need to install** manually on your system :
+- Then, [**Setup.py**](Data/Setup.py) *<-- Right-Click , etc...*
 
-- [**Python 3.11**](https://www.python.org/downloads/macos/) from the official website.
-- Then, download [**Setup.py**](Data/Setup.py) from this wiki and **put it** in the folder you have chosen.
-> [!NOTE]
+> [!WARNING]  
 > On Mac, all programs that use PyTorch (including KaraFan) will run on the **CPU** or **MPS** : it will be **slower** than with a Nvidia GPU.
 
+> [!NOTE]  
+> For more informations, [follow this link ...](https://docs.python.org/3.11/using/mac.html)
 ----
 
-Then ...
-
-**RUN** this « **Install.xxx** » file by double-clicking on it.
-
-**It will do all the dirty cheat for you !**
-
-After the installation, there will be a new file in the folder you have chosen :
-
-- **Setup.py** : for **First Install** and to **Update** the project when a new version is available.
+So ...
 
 ### 3️⃣ Run « **Setup.py** » by double-clicking on it.
 
-After the setup, there will be a new file in the folder you have chosen :
+After the setup, there will be 2 new files in the folder you have chosen :
 
-- **KaraFan.py** : to **Launch** the application.
+- **KaraFan.pyw** : to Launch the application in **pure GUI**.
+- **KaraFan.PY** &nbsp;&nbsp; : to Launch the application in GUI with a **Console Errors** , if KaraFan get stuck or crash !
 
-### 4️⃣ Now, you can launch « **KaraFan.py** » by double-clicking on it.
+*(Report me Bugs in private message on Discord, or post a new issue on GitHub)*
+
+### 4️⃣ Now, you can launch « **KaraFan.xxx** » by double-clicking on it.
 
 **That's it, Enjoy !!** 😎
 
 ## ✅ How To Update ?
 
-Are you deaf ?? 😜
+Simply Run :
 
-I just told you !!
-
-### ```Run the « Setup.py » file !```
+```
+the « Setup.py » file !
+```
 
 What else ... ?
 

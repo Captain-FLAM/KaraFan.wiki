@@ -6,15 +6,16 @@
 
 import os, platform, shutil, subprocess, tempfile, zipfile
 
-#*************************************************
-#****        DEBUG  ->  for DEVELOPERS        ****
-#*************************************************
+#**************************************
+#****        for DEVELOPERS        ****
+#**************************************
 
-# Change to True if you don't want Auto-Updates !!
+# 1.) Check if it was installed by "Git" --> No Auto-Update !
+# 2.) Set this to "True" --> No Auto-Update !
 
 I_AM_A_DEVELOPER = False
 
-#*************************************************
+#**************************************
 
 PYTHON		= "3.11"
 CUDA		= "cu118"
@@ -64,6 +65,94 @@ try:
 		except subprocess.CalledProcessError as e:
 			raise Exception("Error during Install Python dependency : requests !", e.stderr, e.stdout)
 
+	# Get the latest version on GitHub
+	try:
+		response = requests.get(Version_url)
+		if response.status_code == requests.codes.ok:
+			Git_version = response.text.splitlines()[0].replace("# Version", "").strip()
+		else:
+			raise Exception("Unable to check version on GitHub ! Maybe you're behind a firewall ?")
+	except ValueError as e:
+		raise Exception("Error when processing data !", e.stderr, e.stdout)
+	except requests.exceptions.ConnectionError as e:
+		raise Exception("Connection error while trying to fetch version !")
+
+	# Auto-Magic update !
+
+	Install = False
+	if not os.path.exists(Project):
+		Install = True  # First install !
+	else:		
+		# Get local version
+		with open(os.path.join(Project, "App", "__init__.py"), "r") as version_file:
+			Version = version_file.readline().replace("# Version", "").strip()
+		
+		if Version and Git_version:
+			if Git_version > Version:
+				print(f'A new version of "KaraFan" is available : {Git_version} !')
+				
+				# Check if it was installed by "Git" --> No Auto-Update !
+
+				if I_AM_A_DEVELOPER or os.path.exists(os.path.join(Project, ".git")):
+					print("\nYou have to download the new version manually from :")
+					print( Repository )
+					print('... and compare to your code in "KaraFan" folder.\n')
+				else:
+					Install = True
+			else:
+				print('"KaraFan" is up to date.\n')
+
+	if Install:
+		print(f'Downloading the latest version of "KaraFan {Git_version}" from GitHub...')
+		try:
+			response = requests.get(KaraFan + Git_version, allow_redirects=True)
+			if response.status_code == requests.codes.ok:
+				# Create a temporary file
+				temp = tempfile.NamedTemporaryFile(suffix='.zip', delete=False)
+				temp.write(response.content)
+
+				# Remove old files
+				if os.path.exists(Project):
+					shutil.rmtree(Project, onerror = on_rm_error)
+
+				# Unzip the temporary file
+				with zipfile.ZipFile(temp.name, 'r') as zip_ref:
+					zip_ref.extractall(Gdrive)
+					zip_ref.close()
+
+				temp.close()
+				os.remove(temp.name)
+
+				# Rename the new folder
+				shutil.move(os.path.join(Gdrive, "KaraFan-" + Git_version), Project)
+
+				# Copy the "KaraFan.*" to the Parent directory
+				if os.path.exists(os.path.join(Project, "KaraFan.pyw")):
+					shutil.copyfile(os.path.join(Project, "KaraFan.pyw"), os.path.join(os.path.dirname(Project), "KaraFan.pyw"))
+				if os.path.exists(os.path.join(Project, "KaraFan.py")):
+					shutil.copyfile(os.path.join(Project, "KaraFan.py"), os.path.join(os.path.dirname(Project), "KaraFan.py"))
+			else:
+				raise Exception('Unable to download the latest version of "KaraFan" from GitHub !')
+		except ValueError as e:
+			raise Exception("Error when processing data !", e.stderr, e.stdout)
+		except requests.exceptions.ConnectionError as e:
+			raise Exception("Connection error while trying to connect !")
+		
+		print('"KaraFan" is installed.\n')
+
+	os.chdir(Project)  # For pip install
+
+	# Dependencies already installed ?
+	print("Installing dependencies...")
+	try:
+		subprocess.run(PIP + ["install", "-r", "requirements.txt"], text=True, capture_output=True, check=True)
+		subprocess.run(PIP + ["install", "-r", "requirements_PC.txt"], text=True, capture_output=True, check=True)
+		
+		print("Installation done.\n")
+
+	except subprocess.CalledProcessError as e:
+		raise Exception("Error during Install dependencies !", e.stderr, e.stdout)
+
 	# Get FFmpeg from GitHub wiki
 	ffmpeg_exe = os.path.join(user_folder, "ffmpeg") + (".exe" if SYSTEM == 'Windows' else "")
 
@@ -95,90 +184,6 @@ try:
 			raise Exception("Connection error while trying to fetch FFmpeg !")
 		
 		print('"FFmpeg" downloaded.\n')
-
-	# Auto-Magic update !
-
-	# Get the latest version on GitHub
-	try:
-		response = requests.get(Version_url)
-		if response.status_code == requests.codes.ok:
-			Git_version = response.text.splitlines()[0].replace("# Version", "").strip()
-		else:
-			raise Exception("Unable to check version on GitHub ! Maybe you're behind a firewall ?")
-	except ValueError as e:
-		raise Exception("Error when processing data !", e.stderr, e.stdout)
-	except requests.exceptions.ConnectionError as e:
-		raise Exception("Connection error while trying to fetch version !")
-
-	Install = False
-	if not os.path.exists(Project):
-		Install = True  # First install !
-	else:		
-		# Get local version
-		with open(os.path.join(Project, "App", "__init__.py"), "r") as version_file:
-			Version = version_file.readline().replace("# Version", "").strip()
-		
-		if Version and Git_version:
-			if Git_version > Version:
-				print(f'A new version of "KaraFan" is available : {Git_version} !')
-				
-				# Check if it was installed by "Git"
-				if I_AM_A_DEVELOPER or os.path.exists(os.path.join(Project, ".git")):
-					print("\nYou have to download the new version manually from :")
-					print( Repository )
-					print("... and extract it in your Project folder.\n")
-				else:
-					Install = True
-			else:
-				print('"KaraFan" is up to date.\n')
-
-	if Install:
-		print(f'Downloading the latest version of "KaraFan {Git_version}" from GitHub...')
-		try:
-			response = requests.get(KaraFan + Git_version, allow_redirects=True)
-			if response.status_code == requests.codes.ok:
-				# Create a temporary file
-				temp = tempfile.NamedTemporaryFile(suffix='.zip', delete=False)
-				temp.write(response.content)
-
-				# Remove old files
-				if os.path.exists(Project):
-					shutil.rmtree(Project, onerror = on_rm_error)
-
-				# Unzip the temporary file
-				with zipfile.ZipFile(temp.name, 'r') as zip_ref:
-					zip_ref.extractall(Gdrive)
-					zip_ref.close()
-
-				temp.close()
-				os.remove(temp.name)
-
-				# Rename the new folder
-				shutil.move(os.path.join(Gdrive, "KaraFan-" + Git_version), Project)
-
-				# Copy the "KaraFan.pyw" to the Parent directory
-				shutil.copyfile(Project + os.path.sep + "KaraFan.py", os.path.dirname(Project) + os.path.sep + "KaraFan.py")
-			else:
-				raise Exception('Unable to download the latest version of "KaraFan" from GitHub !')
-		except ValueError as e:
-			raise Exception("Error when processing data !", e.stderr, e.stdout)
-		except requests.exceptions.ConnectionError as e:
-			raise Exception("Connection error while trying to connect !")
-		
-		print('"KaraFan" is installed.\n')
-
-	os.chdir(Project)  # For pip install
-
-	# Dependencies already installed ?
-	print("Installing dependencies...")
-	try:
-		subprocess.run(PIP + ["install", "-r", "requirements.txt"], text=True, capture_output=True, check=True)
-		subprocess.run(PIP + ["install", "-r", "requirements_PC.txt"], text=True, capture_output=True, check=True)
-		
-		print("Installation done.\n")
-
-	except subprocess.CalledProcessError as e:
-		raise Exception("Error during Install dependencies !", e.stderr, e.stdout)
 
 	# Install PyTorch CUDA
 	
