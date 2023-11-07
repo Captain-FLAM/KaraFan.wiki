@@ -82,12 +82,16 @@ try:
 	Install = False
 	if not os.path.exists(Project):
 		Install = True  # First install !
-	else:		
+	else:
 		# Get local version
-		with open(os.path.join(Project, "App", "__init__.py"), "r") as version_file:
+		local_file = os.path.join(Project, "App", "__init__.py")
+		if not os.path.exists(local_file):
+			raise Exception('Installation of "KaraFan" is corrupted ! Please delete JUST the folder "KaraFan" and try again.')
+		
+		with open(local_file, "r") as version_file:
 			Version = version_file.readline().replace("# Version", "").strip()
 		
-		if Version and Git_version:
+		if Version != "" and Git_version != "":
 			if Git_version > Version:
 				print(f'A new version of "KaraFan" is available : {Git_version} !')
 				

@@ -30,7 +30,7 @@ git clone https://github.com/Captain-FLAM/KaraFan.git "KaraFan"
 
 Like this, KaraFan will not be updated by the **Automagic Updates** system.
 
-3️⃣ Follow the same instructions as for [**►► PC users**](🚀-Install-PC-users.md) from the **step 2**.
+3️⃣ Follow the same instructions as for [**►► PC users**](🚀-Install-PC-users) from the **step 2**.
 
 4️⃣ Install [Visual Studio Code](https://code.visualstudio.com/)
 
