@@ -6,16 +6,13 @@
 
 import os, platform, shutil, subprocess, tempfile, zipfile
 
-#**************************************
-#****        for DEVELOPERS        ****
-#**************************************
+#************************************************************************
+#****                         for DEVELOPERS                         ****
+#************************************************************************
 
-# 1.) Check if it was installed by "Git" --> No Auto-Update !
-# 2.) Set this to "True" --> No Auto-Update !
+# This setup will Check if it was installed by "Git" --> No Auto-Update !
 
-I_AM_A_DEVELOPER = False
-
-#**************************************
+#************************************************************************
 
 PYTHON		= "3.11"
 CUDA		= "cu118"
@@ -97,7 +94,7 @@ try:
 				
 				# Check if it was installed by "Git" --> No Auto-Update !
 
-				if I_AM_A_DEVELOPER or os.path.exists(os.path.join(Project, ".git")):
+				if os.path.exists(os.path.join(Project, ".git")):
 					print("\nYou have to download the new version manually from :")
 					print( Repository )
 					print('... and compare to your code in "KaraFan" folder.\n')
@@ -130,11 +127,11 @@ try:
 				# Rename the new folder
 				shutil.move(os.path.join(Gdrive, "KaraFan-" + Git_version), Project)
 
-				# Copy the "KaraFan.*" to the Parent directory
-				if os.path.exists(os.path.join(Project, "KaraFan.pyw")):
-					shutil.copyfile(os.path.join(Project, "KaraFan.pyw"), os.path.join(os.path.dirname(Project), "KaraFan.pyw"))
+				# Copy to the Parent directory
 				if os.path.exists(os.path.join(Project, "KaraFan.py")):
 					shutil.copyfile(os.path.join(Project, "KaraFan.py"), os.path.join(os.path.dirname(Project), "KaraFan.py"))
+				if os.path.exists(os.path.join(Project, "KaraFan.pyw")):
+					shutil.copyfile(os.path.join(Project, "KaraFan.pyw"), os.path.join(os.path.dirname(Project), "KaraFan.pyw"))
 			else:
 				raise Exception('Unable to download the latest version of "KaraFan" from GitHub !')
 		except ValueError as e:
