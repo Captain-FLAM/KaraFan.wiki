@@ -42,7 +42,8 @@ and **copy** this Colab notebook on your Google Drive.
 > **If you manually disconnect** while saving an audio file, you will need to delete this file before restarting Colab, as the saved file may be incomplete !!  
 > And especially if the "**GOD Mode**" is activated !
 
-from this [**BIG Google Doc**](https://docs.google.com/document/d/17fjNvJzj8ZGSer7c7OFe_CNfUKbAxEh_OBv94ZdRG5c/edit#heading=h.7kniy2i3s0qc) made by &copy; **Deton 24** :
+~  
+from the [**BIG Google Doc**](https://docs.google.com/document/d/17fjNvJzj8ZGSer7c7OFe_CNfUKbAxEh_OBv94ZdRG5c/edit#heading=h.7kniy2i3s0qc) made by &copy; **Deton 24** :
 
 > [!IMPORTANT]
 > Contrary to every other Colab in this document, KaraFan uses a GUI which launches after executing inference cell. It triggers Google’s timeout security checks frequently esp. in free Colab users, because Google behaves like the separation is not being executed where you do it in GUI, and it’s generally against their policies to execute such code instead pasting commands to execute in Colab cells directly. The same way many RVC Colabs got blocked by Google, but this one is generally not directly for voice cloning, and is not very popular yet, so it wasn’t targeted by Google yet.
