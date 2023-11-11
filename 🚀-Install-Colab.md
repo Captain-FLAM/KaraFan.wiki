@@ -36,7 +36,7 @@ and **copy** this Colab notebook on your Google Drive.
 
 3️⃣ Run your Colab **AGAIN** ... That's it ! 😎
 
-## ⚠️ Troubleshooting
+## ⛔ Troubleshooting
 
 > [!NOTE]
 > **If you manually disconnect** while saving an audio file, you will need to delete this file before restarting Colab, as the saved file may be incomplete !!  
