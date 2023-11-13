@@ -30,7 +30,7 @@ For **ALL file links below** :
 > Even those installed with the **Microsoft Store** !
 
 > [!IMPORTANT]  
-> On Windows 11, you must **allow** first the execution of the file :
+> On Windows 11, you must **allow** first the execution of the **BAT** file :
 > 1. Right-click on the file
 > 1. Choose « **Properties** »
 > 1. In the « **General** » tab, click on the « **Unlock** » button
