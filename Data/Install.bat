@@ -115,6 +115,7 @@ REM Remove installer files
 if exist "%~dp0%PYTHON%" del "%~dp0%PYTHON%" >nul
 if exist "%~dp0vc_redist.x64.exe" del "%~dp0vc_redist.x64.exe" >nul
 if exist "%~dp0Install.zip" del "%~dp0Install.zip" >nul
+if exist "%~dp0Install.exe" del "%~dp0Install.exe" >nul
 
 :End
 echo.

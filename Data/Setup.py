@@ -43,10 +43,6 @@ def on_rm_error(func, path, exc_info):
 try:
 	print('\nWelcome to the "KaraFan" Setup !\n')
 
-	# Temporary fix for old KaraFan < 5.1
-	old_version = os.path.join(Gdrive, "KaraFan-master")
-	if os.path.exists(old_version):  shutil.move(old_version, Project)
-	
 	# Create missing folders
 	user_folder = os.path.join(Gdrive, "KaraFan_user")
 	os.makedirs(user_folder, exist_ok=True)
@@ -128,8 +124,6 @@ try:
 				shutil.move(os.path.join(Gdrive, "KaraFan-" + Git_version), Project)
 
 				# Copy to the Parent directory
-				if os.path.exists(os.path.join(Project, "KaraFan.py")):
-					shutil.copyfile(os.path.join(Project, "KaraFan.py"), os.path.join(os.path.dirname(Project), "KaraFan.py"))
 				if os.path.exists(os.path.join(Project, "KaraFan.pyw")):
 					shutil.copyfile(os.path.join(Project, "KaraFan.pyw"), os.path.join(os.path.dirname(Project), "KaraFan.pyw"))
 			else:

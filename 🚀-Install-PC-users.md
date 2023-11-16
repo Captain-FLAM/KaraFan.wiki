@@ -21,9 +21,13 @@ For **ALL file links below** :
 
 ### 💻 Windows
 
-- [**Install.bat**](Data/Install.zip) *<-- Right-Click , etc...*
+- [**Install.exe**](Data/Install.exe) <-- The easiest way ! (auto-extract the BAT)
+- [**Install.zip**](Data/Install.zip) <-- Bypass the Browser Security
+- [**Install.bat**](Data/Install.bat) <-- Click to show, save it and rename to « **Install.bat** »
 
 **It will do all the dirty cheat for you !**
+
+Tested on VirusTotal : [Install.exe](https://www.virustotal.com/gui/file-analysis/YTBhYzIxNjU5ZDljMjZiNDEyMjJmY2VmZWQyOGIzMjY6MTcwMDEyODUwOQ==) , [Install.zip](https://www.virustotal.com/gui/file-analysis/OGY3MmFjODk4MDQ2MDg5OTFiNGQ2NzY1Zjg5ODAyNTc6MTcwMDEyODU1OA==) , [Install.bat](https://www.virustotal.com/gui/file-analysis/OTBkYmQ1YWU1ZjllMTllODJiOWY3NzJmNGIwNmJmNjQ6MTcwMDEyODY3MA==)
 
 > [!NOTE]  
 > If you have installed **Python 3.11** before **WITHOUT** using this Install.bat, you must **uninstall it** before !  
@@ -70,14 +74,15 @@ So ...
 
 ### 3️⃣ Run « **Setup.py** » by double-clicking on it.
 
-After the setup, there will be 2 new files in the folder you have chosen :
+After the setup, there will be 3 new files in the folder you have chosen :
 
 - **KaraFan.pyw** : to Launch the application in **pure GUI**.
-- **KaraFan.PY** &nbsp;&nbsp; : to Launch the application in GUI with a **Console Errors** , if KaraFan get stuck or crash !
+- **Setup.py** : to **update** the application.
+- **Install.bat** : <-- you can **remove** it, if you wish ...
 
 *(Report me Bugs in private message on Discord, or post a new issue on GitHub)*
 
-### 4️⃣ Now, you can launch « **KaraFan.xxx** » by double-clicking on it.
+### 4️⃣ Now, you can launch « **KaraFan.pyw** » by double-clicking on it.
 
 **That's it, Enjoy !!** 😎
 
