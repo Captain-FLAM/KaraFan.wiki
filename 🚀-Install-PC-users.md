@@ -10,16 +10,11 @@ KaraFan is **very easy** to install :
 
 ... on your PC where you wish to store the « KaraFan » project and **Go inside it**.
 
-For **ALL file links below** :
-
-1. **Right-click** on the appropriate link for your system
-2. Choose « Save target link as ... »
-3. Save it **in the folder you have chosen.**
-4. if it's a Zip file, then Unzip it ! 😛
-
 ### 2️⃣ Install Python
 
 ### 💻 Windows
+
+Download :
 
 - [**Install.exe**](Data/Install.exe) <-- The easiest way ! (auto-extract the BAT)
 - [**Install.zip**](Data/Install.zip) <-- Bypass the Browser Security
@@ -34,7 +29,7 @@ Tested on VirusTotal : [Install.exe](https://www.virustotal.com/gui/file-analysi
 > Even those installed with the **Microsoft Store** !
 
 > [!IMPORTANT]  
-> On Windows 11, you must **allow** first the execution of the **BAT** file :
+> On Windows 11, you must **allow first** the execution of the **BAT** file :
 > 1. Right-click on the file
 > 1. Choose « **Properties** »
 > 1. In the « **General** » tab, click on the « **Unlock** » button
@@ -47,6 +42,8 @@ Tested on VirusTotal : [Install.exe](https://www.virustotal.com/gui/file-analysi
 > ![Run as Administrator](images/Run_as_Administrator.png)
 > 1. Click on the « **Yes** » button
 
+----
+
 ### 💻 Linux --> *untested !*
 
 You have to install it **manually** on your system :
@@ -55,36 +52,39 @@ You have to install it **manually** on your system :
 sudo apt install -y python3.11
 ```
 
-- Then, [**Setup.py**](Data/Setup.py) *<-- Right-Click , etc...*
-
 ### 💻 **Mac OS X** --> ... *in progress* !
 
 You have to install it **manually** from the official website : [**Python 3.11**](https://www.python.org/downloads/macos/)
-
-- Then, [**Setup.py**](Data/Setup.py) *<-- Right-Click , etc...*
 
 > [!WARNING]  
 > On Mac, all programs that use PyTorch (including KaraFan) will run on the **CPU** or **MPS** : it will be **slower** than with a Nvidia GPU.
 
 > [!NOTE]  
 > For more informations, [follow this link ...](https://docs.python.org/3.11/using/mac.html)
+
 ----
+
+Then for **Linux** and **Mac OS X** :
+
+1. **Right-click** on this link --> [**Setup.py**](Data/Setup.py)
+2. Choose « Save target link as ... »
+3. Save it **in the folder you have chosen.**
 
 So ...
 
 ### 3️⃣ Run « **Setup.py** » by double-clicking on it.
 
-After the setup, there will be 3 new files in the folder you have chosen :
+After the install, there will be 3 new files in the folder you have chosen :
 
 - **KaraFan.pyw** : to Launch the application in **pure GUI**.
 - **Setup.py** : to **update** the application.
 - **Install.bat** : <-- you can **remove** it, if you wish ...
 
-*(Report me Bugs in private message on Discord, or post a new issue on GitHub)*
-
 ### 4️⃣ Now, you can launch « **KaraFan.pyw** » by double-clicking on it.
 
 **That's it, Enjoy !!** 😎
+
+*(PLEASE : Report me Bugs in private message on Discord, or post a new issue on GitHub)*
 
 ## ✅ How To Update ?
 
