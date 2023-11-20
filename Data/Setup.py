@@ -16,6 +16,7 @@ import os, platform, shutil, subprocess, tempfile, zipfile
 
 PYTHON		= "3.11"
 CUDA		= "cu118"
+ROCM		= "rocm5.6"
 SYSTEM		= platform.system()
 PIP			= ["py", "-" + PYTHON, "-m", "pip"] if SYSTEM == 'Windows' else ["python" + PYTHON, "-m", "pip"]
 
@@ -185,7 +186,7 @@ try:
 	Install = False
 	try:
 		import torch
-		if not "+" + CUDA in torch.__version__ and SYSTEM != 'Darwin':
+		if SYSTEM != 'Darwin' and CUDA not in torch.__version__ and ROCM not in torch.__version__:
 			subprocess.run(PIP + ["uninstall", "-y", "torch"], text=True, capture_output=True, check=True)
 			Install = True
 	except ImportError:

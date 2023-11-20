@@ -52,12 +52,19 @@ You have to install it **manually** on your system :
 sudo apt install -y python3.11
 ```
 
+> [!WARNING]  
+> If you have an **AMD** GPU, you must install the ROCm driver : [**ROCm**](https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation-Guide.html)  
+> Then you have to install first **PyTorch** with the following command :
+> ```bash
+> pip3 install torch --index-url https://download.pytorch.org/whl/rocm5.6
+> ```
+
 ### 💻 **Mac OS X** --> ... *in progress* !
 
 You have to install it **manually** from the official website : [**Python 3.11**](https://www.python.org/downloads/macos/)
 
 > [!WARNING]  
-> On Mac, all programs that use PyTorch (including KaraFan) will run on the **CPU** or **MPS** : it will be **slower** than with a Nvidia GPU.
+> If you don't have a GPU (**Silicon or AMD**), all programs that use PyTorch (including KaraFan) will run on the **CPU** : it will be **slower** than with a GPU.
 
 > [!NOTE]  
 > For more informations, [follow this link ...](https://docs.python.org/3.11/using/mac.html)
