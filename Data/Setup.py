@@ -16,7 +16,8 @@ import os, platform, shutil, subprocess, tempfile, zipfile
 
 PYTHON		= "3.11"
 CUDA		= "cu118"
-ROCM		= "rocm5.6"
+ROCM		= "rocm5.6"  # Linux + AMD GPU
+
 SYSTEM		= platform.system()
 PIP			= ["py", "-" + PYTHON, "-m", "pip"] if SYSTEM == 'Windows' else ["python" + PYTHON, "-m", "pip"]
 
